@@ -1,0 +1,17 @@
+{
+ "id": "20261126-114033-standard-cible-partiel",
+ "date": "2026-11-26T11:41:33.551Z",
+ "niveau": "standard",
+ "pages": "/404,/contact,/la-seance",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "ecran"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 5,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

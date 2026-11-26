@@ -1,0 +1,10 @@
+[
+  { "id": "morteau", "ville": "Morteau", "rue": "8 avenue Charles de Gaulle", "cp": "25500 Morteau",
+    "repere": { "fr": "À droite du bâtiment de la sécurité sociale." },
+    "carte": "https://www.google.com/maps/search/?api=1&query=8+avenue+Charles+de+Gaulle+25500+Morteau",
+    "lat": 47.0571, "lon": 6.6068 },
+  { "id": "maiche", "ville": "Maîche", "rue": "3 rue Montalembert", "cp": "25120 Maîche",
+    "repere": { "fr": "Accès entre le café de l'hôtel de ville et la boucherie Boissenot." },
+    "carte": "https://www.google.com/maps/search/?api=1&query=3+rue+Montalembert+25120+Maiche",
+    "lat": 47.2526, "lon": 6.8007 }
+]

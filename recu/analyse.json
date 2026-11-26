@@ -1,0 +1,2955 @@
+{
+  "dossier": "/Users/paul/Downloads/ramel-hypnose-recu",
+  "date": "2026-11-26T09:56:28.035Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "femme-galerie-art.jpg",
+      "nom": "femme-galerie-art",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1338,
+      "ratio": "3:2",
+      "ratio_valeur": 1.495,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 200438,
+      "transparence": false,
+      "sujet": {
+        "x": 44.2,
+        "y": 27.4,
+        "l": 11.1,
+        "h": 44.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        41
+      ],
+      "cadrage_css": "50% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 45.5,
+        "bruit": 0.42,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f0cc2b2fccebed6a",
+      "drapeaux": [
+        "produit",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "chaises-dentiste.jpg",
+      "nom": "chaises-dentiste",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 227502,
+      "transparence": false,
+      "sujet": {
+        "x": 8.1,
+        "y": 35.8,
+        "l": 83.3,
+        "h": 50.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        54
+      ],
+      "cadrage_css": "49% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 25,
+        "bruit": 0.29,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8ccc8a4d694d4d0c",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "laetitia-ramel-bureau.jpg",
+      "nom": "laetitia-ramel-bureau",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1621,
+      "ratio": "5:4",
+      "ratio_valeur": 1.234,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 466820,
+      "transparence": false,
+      "sujet": {
+        "x": 40.2,
+        "y": 10.1,
+        "l": 20.3,
+        "h": 58.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        26
+      ],
+      "cadrage_css": "51% 26%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 49.9,
+        "bruit": 0.85,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8089890c0dfd701d",
+      "drapeaux": [
+        "lieu",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "propos-hypnose.jpg",
+      "nom": "propos-hypnose",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1191,
+      "ratio": "1.68",
+      "ratio_valeur": 1.679,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 394152,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 40.6,
+        "l": 41.8,
+        "h": 37.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        55
+      ],
+      "cadrage_css": "32% 55%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 46.3,
+        "bruit": 1,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8b4747c78787cf4",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "bienvenue.jpg",
+      "nom": "bienvenue",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 336043,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 26.5,
+        "l": 39.7,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        43
+      ],
+      "cadrage_css": "54% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 11.1,
+        "bruit": 1,
+        "compression": 1.57,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "030f0f3f39393c3c",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme haut/bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "bienvenue-2.jpg",
+      "nom": "bienvenue-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 192081,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 44.5,
+        "l": 75.3,
+        "h": 55.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        69
+      ],
+      "cadrage_css": "63% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 13.6,
+        "bruit": 0.31,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "bc9ede8e8783a38c",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "prise-rendez-vous-se.png",
+      "nom": "prise-rendez-vous-se",
+      "drapeau": "autre",
+      "largeur": 1614,
+      "hauteur": 961,
+      "ratio": "1.68",
+      "ratio_valeur": 1.68,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 742373,
+      "transparence": true,
+      "sujet": {
+        "x": 20.1,
+        "y": 4.2,
+        "l": 72.7,
+        "h": 79.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        40
+      ],
+      "cadrage_css": "55% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.29,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LES PRISES DE · RENDEZ VOUS SE FONT · AU 06 70 02 11 36.",
+        "blocs": 3,
+        "surface": 5,
+        "details": [
+          {
+            "texte": "LES PRISES DE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RENDEZ VOUS SE FONT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AU 06 70 02 11 36.",
+            "niveau": "document"
+          }
+        ]
+      },
+      "empreinte": "88ce242c82866563",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "logo-snh.png",
+      "nom": "logo-snh",
+      "drapeau": "portrait",
+      "largeur": 786,
+      "hauteur": 781,
+      "ratio": "1:1",
+      "ratio_valeur": 1.006,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 146947,
+      "transparence": true,
+      "sujet": {
+        "x": 2.3,
+        "y": 28.1,
+        "l": 68.3,
+        "h": 54.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        49
+      ],
+      "cadrage_css": "39% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 63.2,
+        "bruit": 0.19,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "786 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "esnect · professionnel · contologie · représentat, · représentat, · représentat, · représentat, · éthiqu · ésentativite",
+        "blocs": 9,
+        "surface": 56.6,
+        "details": [
+          {
+            "texte": "esnect",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "professionnel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "contologie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "représentat,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "représentat,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "représentat,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "représentat,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "éthiqu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ésentativite",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0f3d4547d561338e",
+      "drapeaux": [
+        "portrait",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "plan-ville-maiche.png",
+      "nom": "plan-ville-maiche",
+      "drapeau": "lieu",
+      "largeur": 804,
+      "hauteur": 523,
+      "ratio": "3:2",
+      "ratio_valeur": 1.537,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 185774,
+      "transparence": true,
+      "sujet": {
+        "x": 19.1,
+        "y": 26.5,
+        "l": 51.5,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        52
+      ],
+      "cadrage_css": "47% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 68.3,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "804 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Paris Istanbul · Vente à emporter · seph Aubert · Chaussures Romain · Magasin de chaussures · Dad Coiffure · Fermé temporairement| · Rue Joseph Aubert · CENTURY",
+        "blocs": 39,
+        "surface": 14.1,
+        "details": [
+          {
+            "texte": "Paris Istanbul",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vente à emporter",
+            "niveau": "marque"
+          },
+          {
+            "texte": "seph Aubert",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chaussures Romain",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Magasin de chaussures",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Dad Coiffure",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fermé temporairement|",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Joseph Aubert",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CENTURY 21",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "'Immobilier Nouveau...",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Poste",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D437",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "49117a3a6dc41bec",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "document lisible",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "plan-ville-morteau.png",
+      "nom": "plan-ville-morteau",
+      "drapeau": "lieu",
+      "largeur": 882,
+      "hauteur": 473,
+      "ratio": "1.86",
+      "ratio_valeur": 1.865,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 162825,
+      "transparence": true,
+      "sujet": {
+        "x": 23.5,
+        "y": 8.8,
+        "l": 58.8,
+        "h": 69.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 61.4,
+        "bruit": 0.38,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "882 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Point Nickel · Des Sens aux · Fleurs morteau · Fleuriste · supermarché · Floreal Casino · A Clos Jeune · Pôle emploi - Morteau · une · Jerome Legrand · Chapelle",
+        "blocs": 29,
+        "surface": 17.2,
+        "details": [
+          {
+            "texte": "Point Nickel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Des Sens aux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fleurs morteau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Fleuriste",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "supermarché",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Floreal Casino",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A Clos Jeune",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pôle emploi - Morteau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "une",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jerome Legrand",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Chapelle de Morteau",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Avenue Charles de Gaulle",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2ab23731345a8966",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "document lisible",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "carte-adresse-deux-cabinets.png",
+      "nom": "carte-adresse-deux-cabinets",
+      "drapeau": "plat",
+      "largeur": 627,
+      "hauteur": 538,
+      "ratio": "1.17",
+      "ratio_valeur": 1.165,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 314213,
+      "transparence": true,
+      "sujet": {
+        "x": 13.2,
+        "y": 10.3,
+        "l": 58.8,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        43
+      ],
+      "cadrage_css": "45% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 71.2,
+        "bruit": 0.93,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "627 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "A36 · Baume-les-Dames · Pont-les-Moulins · D50 · Belvoir · SANCEY-LE-GRAND · Pierrefontaine-les-Varans · D50 · Vercel-Villedieu-le-Camp · S Valdahon · D461 · Et",
+        "blocs": 50,
+        "surface": 11.7,
+        "details": [
+          {
+            "texte": "A36",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Baume-les-Dames",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pont-les-Moulins",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D50",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Belvoir",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SANCEY-LE-GRAND",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pierrefontaine-les-Varans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D50",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Vercel-Villedieu-le-Camp",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "S Valdahon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D461",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Etray",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c2d42060028c11c2",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "bienvenue-3.png",
+      "nom": "bienvenue-3",
+      "drapeau": "autre",
+      "largeur": 555,
+      "hauteur": 310,
+      "ratio": "16:9",
+      "ratio_valeur": 1.79,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 39488,
+      "transparence": true,
+      "sujet": {
+        "x": 2.9,
+        "y": 4,
+        "l": 87.2,
+        "h": 52.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        33
+      ],
+      "cadrage_css": "41% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 80.4,
+        "bruit": 0.2,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "555 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Laetitia Ramel. · Maître Praticienne en Hypnose",
+        "blocs": 2,
+        "surface": 27.3,
+        "details": [
+          {
+            "texte": "Laetitia Ramel.",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Maître Praticienne en Hypnose",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "1929455555495441",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "hypnose-redonner-sourire-chirurgien.jpg",
+      "nom": "hypnose-redonner-sourire-chirurgien",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 351871,
+      "transparence": false,
+      "sujet": {
+        "x": 3.2,
+        "y": 0,
+        "l": 62.3,
+        "h": 99.9,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        35,
+        37
+      ],
+      "cadrage_css": "35% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.92
+        }
+      ],
+      "qualite": {
+        "nettete": 35.5,
+        "bruit": 0.84,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6c6ecd8d8d958f8f",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "volcano-metaphore-volcanique.jpg",
+      "nom": "volcano-metaphore-volcanique",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 61383,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 38.2,
+        "l": 16.2,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.99,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 6.9,
+        "bruit": 0.19,
+        "compression": 1.66,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "80100c32b2041000",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "intuition-moment-eureka.jpg",
+      "nom": "intuition-moment-eureka",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 270560,
+      "transparence": false,
+      "sujet": {
+        "x": 24.8,
+        "y": 0,
+        "l": 66.7,
+        "h": 100,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        45
+      ],
+      "cadrage_css": "56% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.61,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LET YOUR · INTUITION · GUIDE YOU. · YOU ARE VHAT · YOU'VE BEEN · LOOKING FOR.",
+        "blocs": 6,
+        "surface": 39.3,
+        "details": [
+          {
+            "texte": "LET YOUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INTUITION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GUIDE YOU.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "YOU ARE VHAT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "YOU'VE BEEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOOKING FOR.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "27434b0b3e169e1a",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "hypnose-vrais-effets.jpg",
+      "nom": "hypnose-vrais-effets",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 342763,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 18.8,
+        "l": 89.3,
+        "h": 80.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 51.3,
+        "bruit": 0.69,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "111ln.",
+        "blocs": 1,
+        "surface": 0,
+        "details": [
+          {
+            "texte": "111ln.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1868635f4d6973db",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "hypnose-art.jpg",
+      "nom": "hypnose-art",
+      "drapeau": "autre",
+      "largeur": 1925,
+      "hauteur": 1050,
+      "ratio": "1.83",
+      "ratio_valeur": 1.833,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 951658,
+      "transparence": false,
+      "sujet": {
+        "x": 48.5,
+        "y": 50,
+        "l": 17.6,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        64
+      ],
+      "cadrage_css": "57% 64%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 26.1,
+        "bruit": 0.63,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "74747595ed356561",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "vie-anterieuremetaphore-vie.jpg",
+      "nom": "vie-anterieuremetaphore-vie",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 229692,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 41.2,
+        "l": 42.6,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        53
+      ],
+      "cadrage_css": "39% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 14,
+        "bruit": 0.32,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d88965919d94a6c7",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "bougie-commemorative.jpg",
+      "nom": "bougie-commemorative",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 338846,
+      "transparence": false,
+      "sujet": {
+        "x": 4.5,
+        "y": 42.8,
+        "l": 57.8,
+        "h": 48.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        57
+      ],
+      "cadrage_css": "42% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 12.7,
+        "bruit": 0.57,
+        "compression": 1.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "alted startina · credit matruction · nie mos · 90a 146| · scount foren · MAy Lim · HOF · ler 106 · afor",
+        "blocs": 9,
+        "surface": 2,
+        "details": [
+          {
+            "texte": "alted startina",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "credit matruction",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nie mos",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "90a 146|",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "scount foren",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MAy Lim",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HOF",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ler 106",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "afor",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "70707030d288ba78",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "happy-man.jpg",
+      "nom": "happy-man",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 351618,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 2.1,
+        "l": 38.7,
+        "h": 62.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        53,
+        35
+      ],
+      "cadrage_css": "53% 35%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 22.6,
+        "bruit": 0.65,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f9f373b398e6b3b3",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "enfants.jpg",
+      "nom": "enfants",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1225,
+      "ratio": "16:10",
+      "ratio_valeur": 1.633,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 117093,
+      "transparence": false,
+      "sujet": {
+        "x": 4.2,
+        "y": 35.5,
+        "l": 69.2,
+        "h": 38.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        50
+      ],
+      "cadrage_css": "43% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 4.1,
+        "bruit": 0.26,
+        "compression": 2.04,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "63e6c7c30d1f0080",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "personne-mesure-poids-balance.jpg",
+      "nom": "personne-mesure-poids-balance",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1459,
+      "ratio": "1.37",
+      "ratio_valeur": 1.371,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 253842,
+      "transparence": false,
+      "sujet": {
+        "x": 59,
+        "y": 0,
+        "l": 41,
+        "h": 83.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        88,
+        26
+      ],
+      "cadrage_css": "88% 26%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 23.3,
+        "bruit": 0.5,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "CAP.-350 lb. · 300 · 250 · 200 · 150",
+        "blocs": 5,
+        "surface": 2.3,
+        "details": [
+          {
+            "texte": "CAP.-350 lb.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "300",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "250",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "200",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "150",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "32b41539622a3080",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "fiv-pma-sterilite-adoption.jpg",
+      "nom": "fiv-pma-sterilite-adoption",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1407,
+      "ratio": "1.42",
+      "ratio_valeur": 1.421,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 106858,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 36.9,
+        "l": 71.9,
+        "h": 62.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        56
+      ],
+      "cadrage_css": "59% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 4.2,
+        "bruit": 0.21,
+        "compression": 1.77,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c0c0a88e062761f8",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "etudiants-suivent-examens.jpg",
+      "nom": "etudiants-suivent-examens",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 380322,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 34,
+        "l": 99.6,
+        "h": 51.8,
+        "source": "corps"
+      },
+      "visages": 5,
+      "cadrage": [
+        50,
+        53
+      ],
+      "cadrage_css": "50% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 40.7,
+        "bruit": 0.64,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e62eacf570e89c94",
+      "drapeaux": [
+        "autre",
+        "5 visages"
+      ]
+    },
+    {
+      "fichier": "enfants-font-bulles.jpg",
+      "nom": "enfants-font-bulles",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 397221,
+      "transparence": false,
+      "sujet": {
+        "x": 6.2,
+        "y": 26.2,
+        "l": 93.8,
+        "h": 73.8,
+        "source": "visage"
+      },
+      "visages": 5,
+      "cadrage": [
+        57,
+        65
+      ],
+      "cadrage_css": "57% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 24.7,
+        "bruit": 0.67,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "30d0d9f8b2325dd9",
+      "drapeaux": [
+        "autre",
+        "5 visages"
+      ]
+    },
+    {
+      "fichier": "woman-holding-cigarette.jpg",
+      "nom": "woman-holding-cigarette",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 310337,
+      "transparence": false,
+      "sujet": {
+        "x": 27.7,
+        "y": 31.9,
+        "l": 72.3,
+        "h": 67.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        51
+      ],
+      "cadrage_css": "57% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 15.8,
+        "bruit": 0.72,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "249440f8d9133421",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "araignee.jpg",
+      "nom": "araignee",
+      "drapeau": "autre",
+      "largeur": 1582,
+      "hauteur": 2000,
+      "ratio": "4:5",
+      "ratio_valeur": 0.791,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 333340,
+      "transparence": false,
+      "sujet": {
+        "x": 44.8,
+        "y": 25.8,
+        "l": 12.8,
+        "h": 27,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        39
+      ],
+      "cadrage_css": "51% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 22.6,
+        "bruit": 0.68,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "20920c0c0717970f",
+      "drapeaux": [
+        "autre",
+        "calme bas/gauche/haut/droite"
+      ]
+    },
+    {
+      "fichier": "fille-bras-tendus.jpg",
+      "nom": "fille-bras-tendus",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 416671,
+      "transparence": false,
+      "sujet": {
+        "x": 28.8,
+        "y": 13,
+        "l": 60.9,
+        "h": 86.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        48
+      ],
+      "cadrage_css": "61% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 16.6,
+        "bruit": 0.43,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8595d3c3a3c3e2f3",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "effet-douche.jpg",
+      "nom": "effet-douche",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1359,
+      "ratio": "3:2",
+      "ratio_valeur": 1.472,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 169458,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 50,
+        "l": 55.9,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        63
+      ],
+      "cadrage_css": "52% 63%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 28.7,
+        "bruit": 0.27,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "23662687a6022231",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "effet-hypnotique.jpg",
+      "nom": "effet-hypnotique",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1325,
+      "ratio": "3:2",
+      "ratio_valeur": 1.509,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 609623,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 36.8,
+        "l": 19.1,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 60.9,
+        "bruit": 1.56,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f9f8703232f0e8d8",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "effet-hypnotique-2.jpg",
+      "nom": "effet-hypnotique-2",
+      "drapeau": "autre",
+      "largeur": 900,
+      "hauteur": 600,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 58944,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 15.9,
+        "l": 86.4,
+        "h": 84.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        51
+      ],
+      "cadrage_css": "37% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 21,
+        "bruit": 0.45,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "900 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9e36fcfffb63c302",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "mais-sinon-se-passe.jpg",
+      "nom": "mais-sinon-se-passe",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1335,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 161680,
+      "transparence": false,
+      "sujet": {
+        "x": 20.7,
+        "y": 1,
+        "l": 42,
+        "h": 67.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        42,
+        37
+      ],
+      "cadrage_css": "42% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 9.3,
+        "bruit": 0.36,
+        "compression": 1.62,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b03868676e6e2c3c",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "mais-sinon-se-passe-2.jpg",
+      "nom": "mais-sinon-se-passe-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 487728,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 27.9,
+        "l": 16.2,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        38
+      ],
+      "cadrage_css": "41% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 52.5,
+        "bruit": 1.35,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f4f0f8fcfcec99b0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "mais-sinon-se-passe-3.jpg",
+      "nom": "mais-sinon-se-passe-3",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1277,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1211697,
+      "transparence": false,
+      "sujet": {
+        "x": 32.8,
+        "y": 10.2,
+        "l": 49.5,
+        "h": 84.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        33
+      ],
+      "cadrage_css": "67% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 32.6,
+        "bruit": 0.78,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8283818104048627",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "hypnose-vrais-effets-2.jpg",
+      "nom": "hypnose-vrais-effets-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 230669,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0.8,
+        "l": 100,
+        "h": 99.2,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        31
+      ],
+      "cadrage_css": "50% 31%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.99
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.99
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 7.3,
+        "bruit": 0.41,
+        "compression": 1.72,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "7cf16565a5b31b0d",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "volcano-metaphore-volcanique-2.jpg",
+      "nom": "volcano-metaphore-volcanique-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 243616,
+      "transparence": false,
+      "sujet": {
+        "x": 39.8,
+        "y": 6.5,
+        "l": 24.4,
+        "h": 58.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        32
+      ],
+      "cadrage_css": "52% 32%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 26.9,
+        "bruit": 0.73,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "30e4ecefcccc8e1a",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "volcano-metaphore-volcanique-3.jpg",
+      "nom": "volcano-metaphore-volcanique-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1330,
+      "ratio": "3:2",
+      "ratio_valeur": 1.504,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 94930,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 36.8,
+        "l": 35.3,
+        "h": 32.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        53
+      ],
+      "cadrage_css": "36% 53%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.9,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 3.4,
+        "bruit": 0.17,
+        "compression": 2.43,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e0e0e0c060bcc201",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "hypnose-art-2.jpg",
+      "nom": "hypnose-art-2",
+      "drapeau": "autre",
+      "largeur": 1867,
+      "hauteur": 2000,
+      "ratio": "0.93",
+      "ratio_valeur": 0.934,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 842397,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 17.6,
+        "l": 17.6,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        36
+      ],
+      "cadrage_css": "50% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 60.1,
+        "bruit": 1.05,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "33072b4d6d333370",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "hypnose-art-3.jpg",
+      "nom": "hypnose-art-3",
+      "drapeau": "autre",
+      "largeur": 1876,
+      "hauteur": 2000,
+      "ratio": "0.94",
+      "ratio_valeur": 0.938,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 932081,
+      "transparence": false,
+      "sujet": {
+        "x": 5.1,
+        "y": 10.5,
+        "l": 88.7,
+        "h": 78.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        44
+      ],
+      "cadrage_css": "51% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 52.7,
+        "bruit": 1.08,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ce0e333b33132c67",
+      "drapeaux": [
+        "autre"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "habitudes",
+    "image": "grok/famille-habitudes",
+    "cadrage": "50% 50%",
+    "nom": {
+      "fr": "Se libérer d'une habitude"
+    },
+    "accroche": {
+      "fr": "Quand un automatisme a pris trop de place."
+    },
+    "themes": [
+      {
+        "id": "tabac",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Arrêter de fumer"
+        },
+        "texte": {
+          "fr": "La séance vise à défaire l'automatisme de la cigarette, en travaillant aussi sur ce qui pourrait la remplacer : grignotage, nervosité. Une façon de reprendre la main sur votre énergie, votre santé et votre budget."
+        },
+        "note": {
+          "fr": "Souvent pris en charge par les complémentaires santé, comme les substituts nicotiniques."
+        }
+      },
+      {
+        "id": "poids",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Perdre du poids"
+        },
+        "texte": {
+          "fr": "Le travail porte sur ce qui freine : les pensées limitantes (« dans la famille, on a un métabolisme lent ») et ce qui « pèse » dans la vie. Laëtitia s'est spécialisée sur le poids auprès de Marie-Thérèse Pontier, à Grenoble."
+        }
+      }
+    ]
+  },
+  {
+    "id": "peurs",
+    "image": "grok/famille-peurs",
+    "cadrage": "50% 55%",
+    "nom": {
+      "fr": "Apaiser une peur"
+    },
+    "accroche": {
+      "fr": "Retrouver du calme face à ce qui fait peur."
+    },
+    "themes": [
+      {
+        "id": "phobies",
+        "pour": "adultes enfants",
+        "titre": {
+          "fr": "Peurs et phobies"
+        },
+        "texte": {
+          "fr": "Soins dentaires, insectes, vertige, avion… La séance aide à regarder autrement ce qui déclenche la peur, pour retrouver de la liberté dans les situations du quotidien."
+        }
+      }
+    ]
+  },
+  {
+    "id": "confiance",
+    "image": "grok/famille-confiance",
+    "cadrage": "50% 50%",
+    "nom": {
+      "fr": "Prendre confiance"
+    },
+    "accroche": {
+      "fr": "Pour soi, ou le jour où il faut être prêt."
+    },
+    "themes": [
+      {
+        "id": "estime",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Estime de soi"
+        },
+        "texte": {
+          "fr": "Se défaire des pensées limitantes nées de l'enfance ou des relations. Par la suggestion, vous entrez dans un état réceptif, concentré sur ce que vous voulez accomplir, en restant conscient tout du long."
+        }
+      },
+      {
+        "id": "performances",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Performances"
+        },
+        "texte": {
+          "fr": "Préparer un examen, un concours, un entretien ou une prise de parole en public, ou améliorer ses performances sportives et professionnelles."
+        }
+      }
+    ]
+  },
+  {
+    "id": "epreuves",
+    "image": "grok/famille-epreuves",
+    "cadrage": "50% 55%",
+    "nom": {
+      "fr": "Traverser une épreuve"
+    },
+    "accroche": {
+      "fr": "Avancer avec ce qui a été vécu."
+    },
+    "themes": [
+      {
+        "id": "deuil",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Deuil et traumatismes"
+        },
+        "texte": {
+          "fr": "Un accompagnement en douceur pour s'apaiser de la douleur et garder le positif. Le deuil d'un travail ou d'une relation est aussi concerné."
+        }
+      },
+      {
+        "id": "metaphore",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Vie antérieure, métaphore de vie"
+        },
+        "texte": {
+          "fr": "Une exploration de ce que l'inconscient met en images : une métaphore qu'il invente, ou une histoire transmise d'une génération à l'autre. Laëtitia ne tranche pas sur la réalité d'une vie antérieure : elle part de ce que vous vivez."
+        }
+      }
+    ]
+  },
+  {
+    "id": "corps",
+    "image": "grok/famille-corps",
+    "cadrage": "50% 55%",
+    "nom": {
+      "fr": "Le corps et ses douleurs"
+    },
+    "accroche": {
+      "fr": "En complément du suivi médical."
+    },
+    "themes": [
+      {
+        "id": "douleurs",
+        "pour": "adultes",
+        "titre": {
+          "fr": "Douleurs chroniques, allergies, intolérances"
+        },
+        "texte": {
+          "fr": "Toujours après une consultation médicale et un diagnostic : un accompagnement pour mieux vivre avec des douleurs « mobiles » comme la fibromyalgie, des douleurs « fantômes » après une amputation, des tensions musculaires, des allergies ou des intolérances."
+        },
+        "note": {
+          "fr": "L'hypnose ne remplace pas un avis médical."
+        }
+      }
+    ]
+  },
+  {
+    "id": "naissance",
+    "image": "grok/famille-naissance",
+    "cadrage": "50% 50%",
+    "nom": {
+      "fr": "Naissance et enfance"
+    },
+    "accroche": {
+      "fr": "Du désir d'enfant aux peurs des plus jeunes."
+    },
+    "themes": [
+      {
+        "id": "accouchement",
+        "pour": "grossesse",
+        "titre": {
+          "fr": "Préparation à l'accouchement"
+        },
+        "texte": {
+          "fr": "La future mère apprend l'auto-hypnose au cabinet, pour apprendre à gérer la douleur et aborder l'accouchement plus sereinement. Idéalement, le suivi commence entre la 25e et la 28e semaine de grossesse."
+        }
+      },
+      {
+        "id": "fiv",
+        "pour": "grossesse",
+        "titre": {
+          "fr": "FIV, PMA, stérilité, adoption"
+        },
+        "texte": {
+          "fr": "Aux côtés du suivi médical, un accompagnement pour libérer le corps et l'esprit des obstacles, conscients ou inconscients, sur le chemin pour devenir mère."
+        }
+      },
+      {
+        "id": "enfants",
+        "pour": "enfants",
+        "titre": {
+          "fr": "Les enfants, dès 3 ans"
+        },
+        "texte": {
+          "fr": "Peurs, phobies, harcèlement, traumatismes. Très réceptifs aux images et aux métaphores, les enfants peuvent trouver dans leur imaginaire de quoi retrouver du confort."
+        },
+        "note": {
+          "fr": "Séance enfant (moins de 18 ans) : 70 €."
+        }
+      }
+    ]
+  }
+]

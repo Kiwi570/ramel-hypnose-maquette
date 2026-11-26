@@ -1,0 +1,16 @@
+{
+  "nom": "Laëtitia Ramel",
+  "sousTitre": "Hypnose ericksonienne",
+  "adresse": "https://ramel-hypnose-maquette.vercel.app",
+  "siteActuel": "www.cabinet-ramel-hypnose.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "accompagnements", "la-seance", "laetitia-ramel", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "rendez-vous" },
+  "couleurs": { "fond": "#EEF1EC", "texte": "#1B2A27", "voile": "#16312C", "theme": "#16312C", "ouverture": "#16312C", "menu": "#EEF1EC" },
+  "formeVoile": "paupiere",
+  "contact": { "telephone": "06 70 02 11 36", "telephoneLien": "+33670021136", "email": "ramel.hypnose@gmail.com", "adresse": "Morteau et Maîche, Doubs" },
+  "polices": ["/assets/fonts/castoro-latin-400-normal.woff2", "/assets/fonts/hanken-grotesk-latin-400-normal.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": false
+}

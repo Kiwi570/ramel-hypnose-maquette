@@ -1,0 +1,191 @@
+{
+  "client": "Cabinet Ramel",
+  "activite": "bien-être",
+  "direction": "Ouvrez les yeux",
+  "date": "2026-11-26T09:48:22.656Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "Accueil",
+      "emplacement": "ouverture plein cadre (titre en bas à gauche, découverte par les paupières) (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Wide landscape of rolling green pastures and dark fir forests of a high rural plateau, a quiet river meandering on the valley floor at dawn, low mist lying in the valleys, a narrow grass path in the center leading toward a soft warm sunrise on the horizon, calm sky in the upper third, a rural high limestone plateau with rolling green pastures and dark spruce and fir forests countryside only: no tea plantation, no rice terraces, no high mountains, no tropical vegetation. Landscape composition, aspect ratio 3:2, the lower third stays dark and simple for text overlay. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A rural high limestone plateau with rolling green pastures and dark spruce and fir forests landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "ouverture plein cadre (titre en bas à gauche, découverte par les paupières) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Wide landscape of rolling green pastures and dark fir forests of a high rural plateau, a quiet river meandering on the valley floor at dawn, low mist lying in the valleys, a narrow grass path in the center leading toward a soft warm sunrise on the horizon, calm sky in the upper third, a rural high limestone plateau with rolling green pastures and dark spruce and fir forests countryside only: no tea plantation, no rice terraces, no high mountains, no tropical vegetation. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A rural high limestone plateau with rolling green pastures and dark spruce and fir forests landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "famille-habitudes",
+      "fichier": "famille-habitudes.jpg",
+      "page": "Accueil et Accompagnements",
+      "emplacement": "carte de la famille Habitudes (tabac, poids)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "A tall window wide open onto a misty fir forest at sunrise, a white linen curtain lifted by a light breeze, a light oak windowsill in the foreground, fresh, airy and bright. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "famille-peurs",
+      "fichier": "famille-peurs.jpg",
+      "page": "Accueil et Accompagnements",
+      "emplacement": "carte de la famille Peurs et phobies",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A narrow wooden footbridge crossing a calm clear river in soft morning mist, the far bank bathed in warm golden light, fir trees on both banks, inviting and safe. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A rural high limestone plateau with rolling green pastures and dark spruce and fir forests landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "famille-confiance",
+      "fichier": "famille-confiance.jpg",
+      "page": "Accueil et Accompagnements",
+      "emplacement": "carte de la famille Confiance (estime de soi, performances)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "Seen from far behind, a small lone silhouette standing upright on a pale limestone rock viewpoint above a valley filled with morning mist, arms relaxed, the sun rising ahead, wide open sky, the face never visible. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A rural high limestone plateau with rolling green pastures and dark spruce and fir forests landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "famille-epreuves",
+      "fichier": "famille-epreuves.jpg",
+      "page": "Accueil et Accompagnements",
+      "emplacement": "carte de la famille Épreuves (deuil, traumatismes, métaphore de vie)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A calm lake at dusk with a small wooden jetty reaching into perfectly still water, soft warm light low on the horizon, gentle reflections of dark fir trees, peaceful and consoling. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A rural high limestone plateau with rolling green pastures and dark spruce and fir forests landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "famille-corps",
+      "fichier": "famille-corps.jpg",
+      "page": "Accueil et Accompagnements",
+      "emplacement": "carte de la famille Corps (douleurs chroniques, allergies)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "A folded light wool blanket and a ceramic cup of herbal tea on a light oak windowsill, soft winter morning light, snowy fir trees softly blurred outside the window, cosy and gentle. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "famille-naissance",
+      "fichier": "famille-naissance.jpg",
+      "page": "Accueil et Accompagnements",
+      "emplacement": "carte de la famille Naissance et enfance",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Soap bubbles floating in warm late-afternoon sunlight above a meadow of small wildflowers, soft bokeh, light and joyful, an empty meadow. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ressentir",
+      "fichier": "ressentir.jpg",
+      "page": "Accueil",
+      "emplacement": "Ce que l'on ressent (image qui s'ouvre jusqu'au plein écran)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A perfectly still lake at sunrise, mirror reflections of low fir-covered hills, thin mist drifting on the water surface, a vast calm pale sky in the upper half. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "seance-ouverture",
+      "fichier": "seance-ouverture.jpg",
+      "page": "La séance",
+      "emplacement": "ouverture scindée (image à gauche, titre à droite)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A calm, bright room for individual sessions in an old stone house: a comfortable reclining armchair in natural linen with a folded wool blanket, a small oak side table with a glass of water, a tall window with a sheer curtain and fir trees outside, warm morning light, empty and welcoming. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accompagnements-ouverture",
+      "fichier": "accompagnements-ouverture.jpg",
+      "page": "Accompagnements",
+      "emplacement": "bandeau panoramique sous le grand titre",
+      "role": "ouverture",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A soft earthen path through a misty fir and spruce forest at sunrise, golden light beams slanting between the trunks, ferns and moss, the path leading to a bright clearing, the main subject centered. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A rural high limestone plateau with rolling green pastures and dark spruce and fir forests landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "laetitia-parcours",
+      "fichier": "laetitia-parcours.jpg",
+      "page": "Laëtitia Ramel",
+      "emplacement": "parcours : de la virologie à l'hypnose",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "texture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "An old black and brass laboratory microscope beside a few glass slides and an open paper notebook on a white bench near a window, soft daylight, clean, calm and studious. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "404",
+      "fichier": "404.jpg",
+      "page": "Page introuvable",
+      "emplacement": "fond de la page 404",
+      "role": "404",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A narrow forest path disappearing into thick white mist among tall fir trees, soft diffuse light, gentle and quiet. Landscape composition, aspect ratio 3:2, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, quiet and reassuring mood, palette of misty pale green-grey, deep fir green, soft dawn gold and a touch of river blue-teal, soft early morning light with a low golden sun, tactile natural linen, light oak wood and soft wool, set in a rural high limestone plateau with rolling green pastures and dark spruce and fir forests on a calm autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

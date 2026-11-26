@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accompagnements : tabac, poids, peurs, confiance, enfants · Laëtitia Ramel</title>
+<meta name="description" content="Onze accompagnements en hypnose ericksonienne, en six familles : habitudes, peurs, confiance, épreuves, corps, naissance et enfance.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ramel-hypnose-maquette.vercel.app/accompagnements">
+<style>:root{--fond:#EEF1EC;--texte:#1B2A27;--voile-fond:#16312C;--ouverture-fond:#16312C;--menu-fond:#EEF1EC}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }figure.bandeau-media{background:url(data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoYAAoAPt1cpkyopSOiMAgBEBuJQBdgA4ZHqQMpcEk10ZpAAP7r+2vRQZ7ldzvTw9m+5tp+xXMp14yA43/l/fgnf3SK/hs/coMuEqXIIBZGQAAA) var(--cadrage,50% 50%)/cover no-repeat}@media (max-width:760px) and (orientation:portrait){figure.bandeau-media{background-image:url(data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBQCdASoYAB4APtFSpEyoJKOiMAwBABoJYwCo9B6TFix5A/5dVqFC3Q6QoWmcn+oAAP5MuX5mMeVdDZk0ECr8+2jxhE8ZcZP45QEIUJH4/PArpkFpbi9O8VIKAL5smuNUJZ8W0rj9J5NnZipruCTQ65NY/lqaFEWljmolcnDIK/qQAAA=)}}</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#16312C">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Laëtitia Ramel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Accompagnements : tabac, poids, peurs, confiance, enfants · Laëtitia Ramel">
+<meta property="og:description" content="Onze accompagnements en hypnose ericksonienne, en six familles : habitudes, peurs, confiance, épreuves, corps, naissance et enfance.">
+<meta property="og:url" content="https://ramel-hypnose-maquette.vercel.app/accompagnements">
+<meta property="og:image" content="https://ramel-hypnose-maquette.vercel.app/assets/partage/accompagnements-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les accompagnements de Laëtitia Ramel, hypnose ericksonienne">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Laëtitia Ramel, hypnose ericksonienne","url":"https://ramel-hypnose-maquette.vercel.app/","telephone":"+33670021136","email":"ramel.hypnose@gmail.com","description":"Laëtitia Ramel, Maître Praticienne en hypnose ericksonienne, reçoit à Morteau et à Maîche (Doubs). Séance adulte 80 €, enfant 70 €.","priceRange":"70 € – 80 €","location":[{"@type":"Place","name":"Cabinet de Morteau","address":{"@type":"PostalAddress","streetAddress":"8 avenue Charles de Gaulle","postalCode":"25500","addressLocality":"Morteau","addressCountry":"FR"}},{"@type":"Place","name":"Cabinet de Maîche","address":{"@type":"PostalAddress","streetAddress":"3 rue Montalembert","postalCode":"25120","addressLocality":"Maîche","addressCountry":"FR"}}],"sameAs":["https://www.facebook.com/laetitiaramelhypnose/","https://www.linkedin.com/in/laetitia-ramel-41a3291a/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="paupiere" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accompagnements</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="56" height="56" data-ouverture-objet>
+  <p class="ouverture-ligne">Fermez les yeux.</p>
+  <p class="ouverture-nom">Laëtitia Ramel · Hypnose ericksonienne</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Laëtitia Ramel, hypnose ericksonienne : accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Laëtitia Ramel</span><small>Hypnose ericksonienne</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements" aria-current="page">Accompagnements</a></li><li><a href="/la-seance" data-libelle="La séance">La séance</a></li><li><a href="/laetitia-ramel" data-libelle="Laëtitia Ramel">Laëtitia Ramel</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements" aria-current="page">Accompagnements</a></li><li style="--i:2"><a href="/la-seance" class="menu-lien" data-libelle="La séance">La séance</a></li><li style="--i:3"><a href="/laetitia-ramel" class="menu-lien" data-libelle="Laëtitia Ramel">Laëtitia Ramel</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a class="bouton" href="tel:+33670021136">Appeler 06 70 02 11 36</a><span class="menu-email">ramel.hypnose@gmail.com</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-tete tete-bandeau" id="debut">
+  <div class="conteneur tete-bandeau-texte">
+    <p class="surtitre" data-anime="gsap">Accompagnements</p>
+    <h1 class="page-titre" data-anime="gsap"><span class="hl-masque"><span class="hl">Ce qui vous</span></span> <span class="hl-masque"><span class="hl"><em>amène</em></span></span></h1>
+    <div class="tete-cote" data-anime="gsap">
+      <p>Onze accompagnements, en six familles. Choisissez une famille, ou parcourez-les tous : chaque fiche dit pour qui, et comment la séance s&#39;y prend.</p>
+      <div class="tete-actions">
+        <a href="/contact#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Prendre rendez-vous</a>
+        <p class="tete-info" data-info-cle>Adultes · enfants dès 3 ans · grossesse</p>
+      </div>
+    </div>
+  </div>
+  <figure class="media bandeau-media" data-grok data-iris-centre data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accompagnements-ouverture-mobile-640.webp 640w, /assets/images/grok/accompagnements-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accompagnements-ouverture-1280.webp" srcset="/assets/images/grok/accompagnements-ouverture-640.webp 640w, /assets/images/grok/accompagnements-ouverture-1280.webp 1280w, /assets/images/grok/accompagnements-ouverture-1920.webp 1920w" sizes="100vw" alt="Sentier dans une forêt de sapins traversée de rayons de soleil" width="1280" height="549" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="fiches section" id="tous">
+  <div class="conteneur">
+    <div class="filtres" data-filtres>
+      <p class="filtres-titre" id="filtres-titre">Filtrer par famille</p>
+      <div class="filtres-boutons" role="group" aria-labelledby="filtres-titre" data-anime="cascade">
+        <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">Tous</button>
+        <button type="button" class="filtre" data-filtre="habitudes" aria-pressed="false">Se libérer d&#39;une habitude</button><button type="button" class="filtre" data-filtre="peurs" aria-pressed="false">Apaiser une peur</button><button type="button" class="filtre" data-filtre="confiance" aria-pressed="false">Prendre confiance</button><button type="button" class="filtre" data-filtre="epreuves" aria-pressed="false">Traverser une épreuve</button><button type="button" class="filtre" data-filtre="corps" aria-pressed="false">Le corps et ses douleurs</button><button type="button" class="filtre" data-filtre="naissance" aria-pressed="false">Naissance et enfance</button>
+      </div>
+      <p class="filtres-compte" aria-live="polite" data-compte-modele="{n} accompagnements affichés">11 accompagnements affichés</p>
+    </div>
+    <div class="famille-bloc" id="habitudes" data-famille="habitudes" data-section>
+      <div class="famille-bloc-tete">
+        <figure class="media famille-bloc-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/famille-habitudes-1320.webp" srcset="/assets/images/grok/famille-habitudes-640.webp 640w, /assets/images/grok/famille-habitudes-960.webp 960w, /assets/images/grok/famille-habitudes-1320.webp 1320w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div>
+          <h2 data-anime="lignes">Se libérer d&#39;une habitude</h2>
+          <p data-anime>Quand un automatisme a pris trop de place.</p>
+        </div>
+      </div>
+      <div class="famille-bloc-fiches" data-anime="cascade">
+        <article class="fiche">
+          <h3>Arrêter de fumer</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>La séance vise à défaire l&#39;automatisme de la cigarette, en travaillant aussi sur ce qui pourrait la remplacer : grignotage, nervosité. Une façon de reprendre la main sur votre énergie, votre santé et votre budget.</p>
+          <p class="fiche-note">Souvent pris en charge par les complémentaires santé, comme les substituts nicotiniques.</p>
+          <p class="fiche-action"><a href="/contact?motif=tabac#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article><article class="fiche">
+          <h3>Perdre du poids</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>Le travail porte sur ce qui freine : les pensées limitantes (« dans la famille, on a un métabolisme lent ») et ce qui « pèse » dans la vie. Laëtitia s&#39;est spécialisée sur le poids auprès de Marie-Thérèse Pontier, à Grenoble.</p>
+          <p class="fiche-action"><a href="/contact?motif=poids#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article>
+      </div>
+    </div><div class="famille-bloc" id="peurs" data-famille="peurs" data-section>
+      <div class="famille-bloc-tete">
+        <figure class="media famille-bloc-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 55%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/famille-peurs-1320.webp" srcset="/assets/images/grok/famille-peurs-640.webp 640w, /assets/images/grok/famille-peurs-960.webp 960w, /assets/images/grok/famille-peurs-1320.webp 1320w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div>
+          <h2 data-anime="lignes">Apaiser une peur</h2>
+          <p data-anime>Retrouver du calme face à ce qui fait peur.</p>
+        </div>
+      </div>
+      <div class="famille-bloc-fiches" data-anime="cascade">
+        <article class="fiche">
+          <h3>Peurs et phobies</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span><span class="etiquette">enfants</span></p>
+          <p>Soins dentaires, insectes, vertige, avion… La séance aide à regarder autrement ce qui déclenche la peur, pour retrouver de la liberté dans les situations du quotidien.</p>
+          <p class="fiche-action"><a href="/contact?motif=phobies#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article>
+      </div>
+    </div><div class="famille-bloc" id="confiance" data-famille="confiance" data-section>
+      <div class="famille-bloc-tete">
+        <figure class="media famille-bloc-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/famille-confiance-1320.webp" srcset="/assets/images/grok/famille-confiance-640.webp 640w, /assets/images/grok/famille-confiance-960.webp 960w, /assets/images/grok/famille-confiance-1320.webp 1320w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div>
+          <h2 data-anime="lignes">Prendre confiance</h2>
+          <p data-anime>Pour soi, ou le jour où il faut être prêt.</p>
+        </div>
+      </div>
+      <div class="famille-bloc-fiches" data-anime="cascade">
+        <article class="fiche">
+          <h3>Estime de soi</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>Se défaire des pensées limitantes nées de l&#39;enfance ou des relations. Par la suggestion, vous entrez dans un état réceptif, concentré sur ce que vous voulez accomplir, en restant conscient tout du long.</p>
+          <p class="fiche-action"><a href="/contact?motif=estime#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article><article class="fiche">
+          <h3>Performances</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>Préparer un examen, un concours, un entretien ou une prise de parole en public, ou améliorer ses performances sportives et professionnelles.</p>
+          <p class="fiche-action"><a href="/contact?motif=performances#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article>
+      </div>
+    </div><div class="famille-bloc" id="epreuves" data-famille="epreuves" data-section>
+      <div class="famille-bloc-tete">
+        <figure class="media famille-bloc-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 55%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/famille-epreuves-1320.webp" srcset="/assets/images/grok/famille-epreuves-640.webp 640w, /assets/images/grok/famille-epreuves-960.webp 960w, /assets/images/grok/famille-epreuves-1320.webp 1320w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div>
+          <h2 data-anime="lignes">Traverser une épreuve</h2>
+          <p data-anime>Avancer avec ce qui a été vécu.</p>
+        </div>
+      </div>
+      <div class="famille-bloc-fiches" data-anime="cascade">
+        <article class="fiche">
+          <h3>Deuil et traumatismes</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>Un accompagnement en douceur pour s&#39;apaiser de la douleur et garder le positif. Le deuil d&#39;un travail ou d&#39;une relation est aussi concerné.</p>
+          <p class="fiche-action"><a href="/contact?motif=deuil#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article><article class="fiche">
+          <h3>Vie antérieure, métaphore de vie</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>Une exploration de ce que l&#39;inconscient met en images : une métaphore qu&#39;il invente, ou une histoire transmise d&#39;une génération à l&#39;autre. Laëtitia ne tranche pas sur la réalité d&#39;une vie antérieure : elle part de ce que vous vivez.</p>
+          <p class="fiche-action"><a href="/contact?motif=metaphore#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article>
+      </div>
+    </div><div class="famille-bloc" id="corps" data-famille="corps" data-section>
+      <div class="famille-bloc-tete">
+        <figure class="media famille-bloc-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 55%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/famille-corps-1320.webp" srcset="/assets/images/grok/famille-corps-640.webp 640w, /assets/images/grok/famille-corps-960.webp 960w, /assets/images/grok/famille-corps-1320.webp 1320w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div>
+          <h2 data-anime="lignes">Le corps et ses douleurs</h2>
+          <p data-anime>En complément du suivi médical.</p>
+        </div>
+      </div>
+      <div class="famille-bloc-fiches" data-anime="cascade">
+        <article class="fiche">
+          <h3>Douleurs chroniques, allergies, intolérances</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">adultes</span></p>
+          <p>Toujours après une consultation médicale et un diagnostic : un accompagnement pour mieux vivre avec des douleurs « mobiles » comme la fibromyalgie, des douleurs « fantômes » après une amputation, des tensions musculaires, des allergies ou des intolérances.</p>
+          <p class="fiche-note">L&#39;hypnose ne remplace pas un avis médical.</p>
+          <p class="fiche-action"><a href="/contact?motif=douleurs#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article>
+      </div>
+    </div><div class="famille-bloc" id="naissance" data-famille="naissance" data-section>
+      <div class="famille-bloc-tete">
+        <figure class="media famille-bloc-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/famille-naissance-1320.webp" srcset="/assets/images/grok/famille-naissance-640.webp 640w, /assets/images/grok/famille-naissance-960.webp 960w, /assets/images/grok/famille-naissance-1320.webp 1320w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1320" height="1650" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div>
+          <h2 data-anime="lignes">Naissance et enfance</h2>
+          <p data-anime>Du désir d&#39;enfant aux peurs des plus jeunes.</p>
+        </div>
+      </div>
+      <div class="famille-bloc-fiches" data-anime="cascade">
+        <article class="fiche">
+          <h3>Préparation à l&#39;accouchement</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">grossesse et désir d&#39;enfant</span></p>
+          <p>La future mère apprend l&#39;auto-hypnose au cabinet, pour apprendre à gérer la douleur et aborder l&#39;accouchement plus sereinement. Idéalement, le suivi commence entre la 25e et la 28e semaine de grossesse.</p>
+          <p class="fiche-action"><a href="/contact?motif=accouchement#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article><article class="fiche">
+          <h3>FIV, PMA, stérilité, adoption</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">grossesse et désir d&#39;enfant</span></p>
+          <p>Aux côtés du suivi médical, un accompagnement pour libérer le corps et l&#39;esprit des obstacles, conscients ou inconscients, sur le chemin pour devenir mère.</p>
+          <p class="fiche-action"><a href="/contact?motif=fiv#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article><article class="fiche">
+          <h3>Les enfants, dès 3 ans</h3>
+          <p class="fiche-pour"><span class="visuellement-cache">Pour</span><span class="etiquette">enfants</span></p>
+          <p>Peurs, phobies, harcèlement, traumatismes. Très réceptifs aux images et aux métaphores, les enfants peuvent trouver dans leur imaginaire de quoi retrouver du confort.</p>
+          <p class="fiche-note">Séance enfant (moins de 18 ans) : 70 €.</p>
+          <p class="fiche-action"><a href="/contact?motif=enfants#rendez-vous" class="lien-fleche" data-libelle="Contact">Rendez-vous pour ce thème</a></p>
+        </article>
+      </div>
+    </div>
+    <p class="precaution" data-anime>Les séances d&#39;hypnose ne remplacent pas un avis médical. Seul un médecin peut poser un diagnostic, prescrire ou modifier un traitement.</p>
+  </div>
+</section>
+<section class="tabac section" id="cout-du-tabac">
+  <div class="conteneur tabac-grille">
+    <header class="tete-section">
+      <p class="surtitre" data-anime>Arrêter de fumer</p>
+      <h2 data-anime="lignes">Ce que coûte <em>le tabac</em></h2>
+      <p class="tete-texte" data-anime>Une estimation simple, à partir de ce que vous dépensez chaque jour en cigarettes.</p>
+    </header>
+    <div class="tabac-outil sombre" data-tabac data-anime>
+      <label class="tabac-libelle" for="tabac-jour">Dépense par jour <output for="tabac-jour" data-tabac-jour>9,30 €</output></label>
+      <input id="tabac-jour" type="range" min="2" max="30" step="0.1" value="9.3">
+      <div class="tabac-jauge" aria-hidden="true" data-effet="cout-tabac"><span data-tabac-barre></span></div>
+      <dl class="tabac-resultats">
+        <div><dt>par semaine</dt><dd data-prix data-tabac-semaine>65 €</dd></div>
+        <div><dt>par mois</dt><dd data-prix data-tabac-mois>283 €</dd></div>
+        <div class="tabac-an"><dt>par an</dt><dd data-prix data-tabac-an>3 395 €</dd></div>
+      </dl>
+      <p class="tabac-note">Estimation : dépense du jour × 7, × 30,4 et × 365. À titre indicatif.</p>
+      <p><a href="/contact?motif=tabac#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Rendez-vous pour arrêter de fumer</a></p>
+    </div>
+  </div>
+</section>
+<section class="appel sombre" id="appel">
+  <div class="conteneur appel-grille">
+    <h2 data-anime="lignes">Une question sur votre <em>situation</em></h2>
+    <p class="appel-texte" data-anime>Le plus simple est d&#39;en parler : le secrétariat vous oriente et fixe un premier rendez-vous, à Morteau ou à Maîche.</p>
+    <p class="appel-tel" data-effet="souffle"><span class="souffle-halo" aria-hidden="true" data-audit-ignorer></span><a href="tel:+33670021136" data-survol="magnetique"><span class="appel-tel-libelle">Secrétariat et rendez-vous</span>06 70 02 11 36</a></p>
+    <p class="appel-suite" data-anime><span class="email">ramel.hypnose@gmail.com</span><a href="/contact#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Faire une demande</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo-clair.svg" alt="" width="40" height="40">Laëtitia Ramel</p>
+      <p>Hypnose ericksonienne<br>Maître Praticienne, adhérente au SNH</p>
+      <p><a class="pied-tel" href="tel:+33670021136">06 70 02 11 36</a><br><span class="email">ramel.hypnose@gmail.com</span></p>
+    </div>
+    <div>
+      <p class="pied-titre">Les cabinets</p>
+      <p>8 avenue Charles de Gaulle<br>25500 Morteau</p><p>3 rue Montalembert<br>25120 Maîche</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements" aria-current="page">Accompagnements</a></li><li><a href="/la-seance" data-libelle="La séance">La séance</a></li><li><a href="/laetitia-ramel" data-libelle="Laëtitia Ramel">Laëtitia Ramel</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Les séances d&#39;hypnose ne remplacent pas un avis médical. Seul un médecin peut poser un diagnostic, prescrire ou modifier un traitement.</p><p>Mentions légales et politique de confidentialité : à compléter.</p><p>Maquette : le formulaire est simulé, rien n&#39;est envoyé. Les images marquées « Illustration générée » ont été créées par intelligence artificielle.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33670021136">Appeler</a>
+  <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
+</div>
+</body>
+</html>

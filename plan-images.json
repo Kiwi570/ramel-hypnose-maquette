@@ -1,0 +1,236 @@
+[
+  {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+    "role": "ouverture",
+    "mobile": "9:16",
+    "zone_texte": "bas",
+    "page": "Accueil",
+    "emplacement": "ouverture plein cadre (titre en bas à gauche, découverte par les paupières)",
+    "priorite": "Indispensable",
+    "scene": "rolling green pastures and dark fir forests of a high rural plateau, a quiet river meandering on the valley floor",
+    "alt": "Pâturages et forêts de sapins dans la brume d'un matin d'automne",
+    "beaute": 5
+  },
+  {
+    "nom": "grok/famille-habitudes",
+    "source": "recu/grok/famille-habitudes.jpg",
+    "role": "galerie",
+    "page": "Accueil et Accompagnements",
+    "emplacement": "carte de la famille Habitudes (tabac, poids)",
+    "priorite": "Indispensable",
+    "gabarit": "texture",
+    "consigne_scene": "A tall window wide open onto a misty fir forest at sunrise, a white linen curtain lifted by a light breeze, a light oak windowsill in the foreground, fresh, airy and bright",
+    "alt": "Fenêtre grande ouverte sur une forêt de sapins au lever du soleil",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/famille-peurs",
+    "source": "recu/grok/famille-peurs.jpg",
+    "role": "galerie",
+    "page": "Accueil et Accompagnements",
+    "emplacement": "carte de la famille Peurs et phobies",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "A narrow wooden footbridge crossing a calm clear river in soft morning mist, the far bank bathed in warm golden light, fir trees on both banks, inviting and safe",
+    "alt": "Passerelle en bois au-dessus d'une rivière calme dans la brume",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/famille-confiance",
+    "source": "recu/grok/famille-confiance.jpg",
+    "role": "galerie",
+    "page": "Accueil et Accompagnements",
+    "emplacement": "carte de la famille Confiance (estime de soi, performances)",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "Seen from far behind, a small lone silhouette standing upright on a pale limestone rock viewpoint above a valley filled with morning mist, arms relaxed, the sun rising ahead, wide open sky, the face never visible",
+    "alt": "Silhouette de dos sur un belvédère, face à une vallée dans la brume",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/famille-epreuves",
+    "source": "recu/grok/famille-epreuves.jpg",
+    "role": "galerie",
+    "page": "Accueil et Accompagnements",
+    "emplacement": "carte de la famille Épreuves (deuil, traumatismes, métaphore de vie)",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "A calm lake at dusk with a small wooden jetty reaching into perfectly still water, soft warm light low on the horizon, gentle reflections of dark fir trees, peaceful and consoling",
+    "alt": "Ponton de bois sur un lac immobile au crépuscule",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/famille-corps",
+    "source": "recu/grok/famille-corps.jpg",
+    "role": "galerie",
+    "page": "Accueil et Accompagnements",
+    "emplacement": "carte de la famille Corps (douleurs chroniques, allergies)",
+    "priorite": "Indispensable",
+    "gabarit": "texture",
+    "consigne_scene": "A folded light wool blanket and a ceramic cup of herbal tea on a light oak windowsill, soft winter morning light, snowy fir trees softly blurred outside the window, cosy and gentle",
+    "alt": "Couverture de laine et tasse de tisane sur un rebord de fenêtre en hiver",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/famille-naissance",
+    "source": "recu/grok/famille-naissance.jpg",
+    "role": "galerie",
+    "page": "Accueil et Accompagnements",
+    "emplacement": "carte de la famille Naissance et enfance",
+    "priorite": "Indispensable",
+    "gabarit": "texture",
+    "consigne_scene": "Soap bubbles floating in warm late-afternoon sunlight above a meadow of small wildflowers, soft bokeh, light and joyful, an empty meadow",
+    "alt": "Bulles de savon dans la lumière au-dessus d'un pré fleuri",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/ressentir",
+    "source": "recu/grok/ressentir.jpg",
+    "role": "section-fond",
+    "mobile": "9:16",
+    "zone_texte": "haut",
+    "page": "Accueil",
+    "emplacement": "Ce que l'on ressent (image qui s'ouvre jusqu'au plein écran)",
+    "priorite": "Indispensable",
+    "gabarit": "section-fond",
+    "consigne_scene": "A perfectly still lake at sunrise, mirror reflections of low fir-covered hills, thin mist drifting on the water surface, a vast calm pale sky in the upper half",
+    "alt": "Lac immobile au lever du jour, brume légère sur l'eau",
+    "beaute": 5
+  },
+  {
+    "nom": "grok/seance-ouverture",
+    "source": "recu/grok/seance-ouverture.jpg",
+    "role": "ouverture",
+    "ratio": "4:5",
+    "mobile": "4:5",
+    "page": "La séance",
+    "emplacement": "ouverture scindée (image à gauche, titre à droite)",
+    "priorite": "Indispensable",
+    "gabarit": "scene-metier",
+    "consigne_scene": "A calm, bright room for individual sessions in an old stone house: a comfortable reclining armchair in natural linen with a folded wool blanket, a small oak side table with a glass of water, a tall window with a sheer curtain and fir trees outside, warm morning light, empty and welcoming",
+    "alt": "Fauteuil en lin près d'une fenêtre, dans une pièce calme",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1320
+    ]
+  },
+  {
+    "nom": "grok/accompagnements-ouverture",
+    "source": "recu/grok/accompagnements-ouverture.jpg",
+    "role": "ouverture",
+    "ratio": "21:9",
+    "mobile": "4:5",
+    "page": "Accompagnements",
+    "emplacement": "bandeau panoramique sous le grand titre",
+    "priorite": "Indispensable",
+    "gabarit": "lieu",
+    "consigne_scene": "A soft earthen path through a misty fir and spruce forest at sunrise, golden light beams slanting between the trunks, ferns and moss, the path leading to a bright clearing, the main subject centered",
+    "alt": "Sentier dans une forêt de sapins traversée de rayons de soleil",
+    "beaute": 5
+  },
+  {
+    "nom": "grok/laetitia-parcours",
+    "source": "recu/grok/laetitia-parcours.jpg",
+    "role": "vignette",
+    "page": "Laëtitia Ramel",
+    "emplacement": "parcours : de la virologie à l'hypnose",
+    "priorite": "Conseillée",
+    "gabarit": "texture",
+    "consigne_scene": "An old black and brass laboratory microscope beside a few glass slides and an open paper notebook on a white bench near a window, soft daylight, clean, calm and studious",
+    "alt": "Microscope de laboratoire et carnet de notes près d'une fenêtre",
+    "beaute": 4
+  },
+  {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "mobile": "9:16",
+    "zone_texte": "haut",
+    "page": "Page introuvable",
+    "emplacement": "fond de la page 404",
+    "priorite": "Conseillée",
+    "gabarit": "404",
+    "consigne_scene": "A narrow forest path disappearing into thick white mist among tall fir trees, soft diffuse light, gentle and quiet",
+    "alt": "Sentier qui se perd dans la brume entre les sapins",
+    "beaute": 4
+  },
+  {
+    "nom": "laetitia-portrait",
+    "source": "recu/laetitia-ramel-bureau.jpg",
+    "role": "portrait",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1280
+    ],
+    "cadrage": [
+      50,
+      30
+    ],
+    "beaute": 4,
+    "alt": "Laëtitia Ramel à son bureau, dans son cabinet"
+  },
+  {
+    "nom": "cabinet-bureau",
+    "source": "recu/propos-hypnose.jpg",
+    "role": "vignette",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "cadrage": [
+      40,
+      55
+    ],
+    "beaute": 3,
+    "alt": "Le cabinet : un fauteuil inclinable près de la fenêtre, le bureau en bois clair"
+  },
+  {
+    "nom": "logo-snh",
+    "source": "recu/logo-snh.png",
+    "role": "vignette",
+    "alt": "Syndicat National des Hypnothérapeutes (SNH)",
+    "ratio": "1:1",
+    "largeurs": [
+      240,
+      480
+    ],
+    "beaute": 3
+  }
+]

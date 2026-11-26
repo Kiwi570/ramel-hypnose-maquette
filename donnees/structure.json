@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Laëtitia Ramel, hypnose ericksonienne",
+  "url": "https://ramel-hypnose-maquette.vercel.app/",
+  "telephone": "+33670021136",
+  "email": "ramel.hypnose@gmail.com",
+  "description": { "fr": "Laëtitia Ramel, Maître Praticienne en hypnose ericksonienne, reçoit à Morteau et à Maîche (Doubs). Séance adulte 80 €, enfant 70 €." },
+  "priceRange": "70 € – 80 €",
+  "location": [
+    { "@type": "Place", "name": "Cabinet de Morteau", "address": { "@type": "PostalAddress", "streetAddress": "8 avenue Charles de Gaulle", "postalCode": "25500", "addressLocality": "Morteau", "addressCountry": "FR" } },
+    { "@type": "Place", "name": "Cabinet de Maîche", "address": { "@type": "PostalAddress", "streetAddress": "3 rue Montalembert", "postalCode": "25120", "addressLocality": "Maîche", "addressCountry": "FR" } }
+  ],
+  "sameAs": ["https://www.facebook.com/laetitiaramelhypnose/", "https://www.linkedin.com/in/laetitia-ramel-41a3291a/"]
+}

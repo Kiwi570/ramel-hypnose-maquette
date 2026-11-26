@@ -1,0 +1,367 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Rendez-vous",
+    "actionEnteteLong": "Prendre rendez-vous",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Fermez les yeux.",
+    "logo": "Laëtitia Ramel, hypnose ericksonienne : accueil",
+    "secretariat": "Secrétariat et rendez-vous",
+    "ecrire": "Écrire",
+    "cabinets": "Les cabinets",
+    "legal": "Mentions légales et politique de confidentialité : à compléter.",
+    "maquette": "Maquette : le formulaire est simulé, rien n'est envoyé.",
+    "credits": "Les images marquées « Illustration générée » ont été créées par intelligence artificielle.",
+    "precaution": "Les séances d'hypnose ne remplacent pas un avis médical. Seul un médecin peut poser un diagnostic, prescrire ou modifier un traitement.",
+    "itineraire": "Itinéraire",
+    "nouvelOnglet": "(nouvel onglet)",
+    "rendezVousPour": "Rendez-vous pour ce thème",
+    "decouvrir": "Voir le détail"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Laëtitia Ramel, hypnose ericksonienne à Morteau et Maîche",
+      "description": "Maître Praticienne en hypnose ericksonienne dans le Haut-Doubs : tabac, poids, peurs, confiance, épreuves, enfants dès 3 ans. Séance adulte 80 €, enfant 70 €.",
+      "nav": "Accueil",
+      "partageAlt": "Laëtitia Ramel, hypnose ericksonienne : Vivez. Écoutez. Ressentez.",
+      "accroche": "Vivez. Écoutez. Ressentez."
+    },
+    "accompagnements": {
+      "titre": "Accompagnements : tabac, poids, peurs, confiance, enfants · Laëtitia Ramel",
+      "description": "Onze accompagnements en hypnose ericksonienne, en six familles : habitudes, peurs, confiance, épreuves, corps, naissance et enfance.",
+      "nav": "Accompagnements",
+      "partageAlt": "Les accompagnements de Laëtitia Ramel, hypnose ericksonienne",
+      "accroche": "Ce qui vous amène"
+    },
+    "la-seance": {
+      "titre": "La séance d'hypnose : déroulé, tarifs, remboursement · Laëtitia Ramel",
+      "description": "Comment se passe une séance d'hypnose ericksonienne, ce que l'on ressent, les idées reçues, les tarifs et le remboursement par la mutuelle.",
+      "nav": "La séance",
+      "partageAlt": "Une séance d'hypnose avec Laëtitia Ramel",
+      "accroche": "Une séance, pas un spectacle"
+    },
+    "laetitia-ramel": {
+      "titre": "Laëtitia Ramel, de la virologie à l'hypnose ericksonienne",
+      "description": "Master en virologie, formation en Suisse et en France, spécialisation sur le poids, adhérente au SNH : le parcours de Laëtitia Ramel.",
+      "nav": "Laëtitia Ramel",
+      "partageAlt": "Laëtitia Ramel, Maître Praticienne en hypnose ericksonienne",
+      "accroche": "Laëtitia Ramel"
+    },
+    "contact": {
+      "titre": "Contact et rendez-vous : Morteau et Maîche · Laëtitia Ramel",
+      "description": "Secrétariat au 06 70 02 11 36. Cabinets au 8 avenue Charles de Gaulle à Morteau et au 3 rue Montalembert à Maîche.",
+      "nav": "Contact",
+      "partageAlt": "Contact et rendez-vous, cabinets de Morteau et Maîche",
+      "accroche": "06 70 02 11 36"
+    },
+    "404": {
+      "titre": "Page introuvable · Laëtitia Ramel",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Hypnose ericksonienne · Morteau et Maîche",
+      "titre1": "Vivez.",
+      "titre2": "Écoutez.",
+      "titre3": "Ressentez.",
+      "texte": "Laëtitia Ramel, Maître Praticienne en hypnose ericksonienne, vous reçoit dans le Haut-Doubs pour arrêter de fumer, apaiser une peur, prendre confiance ou traverser une épreuve. Vous êtes entre de bonnes mains.",
+      "action": "Appeler le 06 70 02 11 36",
+      "action2": "Prendre rendez-vous",
+      "info": "Séance adulte 80 € · enfant 70 €",
+      "alt": "Pâturages et forêts de sapins dans la brume d'un matin d'automne"
+    },
+    "familles": {
+      "surtitre": "Accompagnements",
+      "titre": "Ce qui vous",
+      "titreMot": "amène",
+      "texte": "Onze accompagnements, en six familles. Chaque séance est construite pour vous, autour de l'objectif que vous fixez ensemble.",
+      "tout": "Voir les onze accompagnements",
+      "themes": "{n} thèmes"
+    },
+    "mains": {
+      "surtitre": "Votre praticienne",
+      "titre": "Entre de bonnes",
+      "titreMot": "mains",
+      "texte": "Diplômée d'un master en virologie, Laëtitia Ramel a découvert l'hypnose en cherchant à soulager ses propres allergies. Elle s'est formée en Suisse, à l'Institut d'Hypnose Thérapeutique de Denis Jaccard, et en France, avec une spécialisation sur le poids auprès de Marie-Thérèse Pontier.",
+      "p1": "Maître Praticienne en hypnose ericksonienne",
+      "p2": "Adhérente au Syndicat National des Hypnothérapeutes (SNH)",
+      "p3": "Une formation scientifique : master en virologie, parcours en immunologie",
+      "c1": "accompagnements",
+      "c2": "cabinets dans le Haut-Doubs",
+      "c3": "ans : l'âge des plus jeunes",
+      "lien": "Son parcours",
+      "alt": "Laëtitia Ramel à son bureau"
+    },
+    "temps": {
+      "surtitre": "Le déroulé",
+      "titre": "Une séance en trois",
+      "titreMot": "temps",
+      "t1": "Faire connaissance",
+      "x1": "Vous échangez avec Laëtitia pour définir ensemble le but de la séance.",
+      "t2": "S'installer",
+      "x2": "Vous vous installez confortablement, au calme.",
+      "t3": "Se laisser guider",
+      "x3": "La séance, personnalisée, est guidée par sa voix. Vous restez conscient du début à la fin.",
+      "lien": "Tout savoir sur la séance"
+    },
+    "ressentir": {
+      "gauche": "Un état",
+      "droite": "naturel",
+      "texte": "L'hypnose ressemble à la rêverie d'un long trajet sur l'autoroute, ou à ce moment où l'on s'endort. Vous entendez tout, vous restez maître de vous : l'hypnose thérapeutique n'a rien à voir avec l'hypnose de spectacle.",
+      "alt": "Lac immobile au lever du jour, brume légère sur l'eau"
+    },
+    "tarifs": {
+      "surtitre": "Tarifs",
+      "titre": "Le prix d'une",
+      "titreMot": "séance",
+      "adulte": "Séance adulte",
+      "enfant": "Séance enfant",
+      "enfantNote": "moins de 18 ans, dès 3 ans",
+      "mutuelleTitre": "Remboursement",
+      "mutuelle": "Selon votre contrat, votre complémentaire santé peut rembourser tout ou partie des séances. Le numéro d'adhérente au SNH figure sur chaque facture.",
+      "lien": "Tarifs et remboursement en détail"
+    },
+    "cabinets": {
+      "surtitre": "Où consulter",
+      "titre": "Deux cabinets dans le",
+      "titreMot": "Haut-Doubs",
+      "texte": "Deux adresses, un même secrétariat : les rendez-vous se prennent au téléphone, pour l'un ou l'autre cabinet.",
+      "carteTitre": "Carte des deux cabinets, Morteau et Maîche, dans le Doubs",
+      "suisse": "Suisse"
+    },
+    "faq": {
+      "surtitre": "Questions",
+      "titre": "Vous vous",
+      "titreMot": "demandez"
+    },
+    "appel": {
+      "titre": "Prenez",
+      "titreMot": "rendez-vous",
+      "texte": "Le secrétariat répond pour les deux cabinets. Vous pouvez aussi écrire, ou laisser une demande en ligne.",
+      "demande": "Faire une demande"
+    }
+  },
+  "accompagnements": {
+    "tete": {
+      "surtitre": "Accompagnements",
+      "titre": "Ce qui vous",
+      "titreMot": "amène",
+      "texte": "Onze accompagnements, en six familles. Choisissez une famille, ou parcourez-les tous : chaque fiche dit pour qui, et comment la séance s'y prend.",
+      "info": "Adultes · enfants dès 3 ans · grossesse",
+      "action": "Prendre rendez-vous",
+      "alt": "Sentier dans une forêt de sapins traversée de rayons de soleil"
+    },
+    "filtres": {
+      "titre": "Filtrer par famille",
+      "tous": "Tous",
+      "compte": "{n} accompagnements affichés",
+      "pour": "Pour",
+      "adultes": "adultes",
+      "enfants": "enfants",
+      "grossesse": "grossesse et désir d'enfant"
+    },
+    "tabac": {
+      "surtitre": "Arrêter de fumer",
+      "titre": "Ce que coûte",
+      "titreMot": "le tabac",
+      "texte": "Une estimation simple, à partir de ce que vous dépensez chaque jour en cigarettes.",
+      "parJour": "Dépense par jour",
+      "semaine": "par semaine",
+      "mois": "par mois",
+      "an": "par an",
+      "note": "Estimation : dépense du jour × 7, × 30,4 et × 365. À titre indicatif.",
+      "action": "Rendez-vous pour arrêter de fumer"
+    },
+    "appel": {
+      "titre": "Une question sur votre",
+      "titreMot": "situation",
+      "texte": "Le plus simple est d'en parler : le secrétariat vous oriente et fixe un premier rendez-vous, à Morteau ou à Maîche."
+    }
+  },
+  "seance": {
+    "tete": {
+      "surtitre": "La séance",
+      "titre": "Une séance, pas un",
+      "titreMot": "spectacle",
+      "texte": "L'hypnose ericksonienne est une approche brève, souple et indirecte. Elle s'appuie sur vos propres ressources, et n'a rien à voir avec l'hypnose de scène.",
+      "info": "Séance adulte 80 € · enfant 70 €",
+      "action": "Prendre rendez-vous",
+      "alt": "Fauteuil en lin près d'une fenêtre, dans une pièce calme"
+    },
+    "deroule": {
+      "surtitre": "Le déroulé",
+      "titre": "Trois temps,",
+      "titreMot": "à votre rythme",
+      "t1": "Faire connaissance",
+      "x1": "Tout commence par une prise de contact : vous dites ce qui vous amène, et vous définissez ensemble le but de la séance. C'est lui qui guidera tout le reste.",
+      "t2": "S'installer confortablement",
+      "x2": "Vous prenez place au calme, confortablement installé. L'état d'hypnose est un état naturel, proche de la rêverie.",
+      "t3": "Se laisser guider par la voix",
+      "x3": "La séance est personnalisée, guidée par la voix de Laëtitia. Vous entendez tout et vous restez conscient pendant toute la séance.",
+      "alt": "Le cabinet : un fauteuil inclinable près de la fenêtre, le bureau en bois clair"
+    },
+    "idees": {
+      "surtitre": "Idées reçues",
+      "titre": "Ce que l'hypnose",
+      "titreMot": "n'est pas",
+      "i1": "Sous hypnose, on perd conscience.",
+      "r1": "Vous restez conscient pendant toute la séance, et vous entendez tout.",
+      "i2": "On peut me faire faire n'importe quoi.",
+      "r2": "Non : l'inconscient garde ses sécurités. Rien ne se fait contre votre volonté.",
+      "i3": "On peut rester bloqué.",
+      "r3": "Non : c'est un état naturel, proche du début du sommeil, dont on sort à la fin de la séance.",
+      "i4": "C'est comme à la télévision.",
+      "r4": "L'hypnose thérapeutique est douce et non directive : rien à voir avec l'hypnose de spectacle."
+    },
+    "tarifs": {
+      "surtitre": "Tarifs et remboursement",
+      "titre": "Simple et",
+      "titreMot": "clair",
+      "adulte": "Séance adulte",
+      "enfant": "Séance enfant",
+      "enfantNote": "moins de 18 ans, dès 3 ans",
+      "m1t": "Votre complémentaire santé",
+      "m1": "Selon votre contrat, elle peut rembourser tout ou partie des séances, en général au titre du forfait « médecines douces ».",
+      "m2t": "L'arrêt du tabac",
+      "m2": "Souvent pris en charge, comme les substituts nicotiniques. Renseignez-vous auprès de votre mutuelle.",
+      "m3t": "Le numéro SNH",
+      "m3": "Laëtitia est adhérente au Syndicat National des Hypnothérapeutes : son numéro figure sur chaque facture.",
+      "precautionTitre": "Une précaution",
+      "snhAlt": "Logo du Syndicat National des Hypnothérapeutes (SNH)"
+    },
+    "appel": {
+      "titre": "Envie de",
+      "titreMot": "commencer ?",
+      "texte": "Un appel suffit : le secrétariat fixe votre première séance, à Morteau ou à Maîche."
+    }
+  },
+  "laetitia": {
+    "tete": {
+      "surtitre": "Maître Praticienne en hypnose ericksonienne",
+      "titre1": "Laëtitia",
+      "titre2": "Ramel",
+      "texte": "Une scientifique de formation, qui a choisi l'hypnose. Elle reçoit à Morteau et à Maîche, adultes et enfants dès 3 ans.",
+      "info": "Morteau · Maîche · adhérente au SNH",
+      "action": "Prendre rendez-vous",
+      "alt": "Portrait de Laëtitia Ramel"
+    },
+    "parcours": {
+      "surtitre": "Parcours",
+      "titre": "De la virologie à",
+      "titreMot": "l'hypnose",
+      "e1t": "Une formation scientifique",
+      "e1": "Un master en virologie, un parcours en immunologie.",
+      "e2t": "La découverte de l'hypnose",
+      "e2": "En cherchant à soulager ses propres allergies.",
+      "e3t": "Une double formation",
+      "e3": "En Suisse, à l'Institut d'Hypnose Thérapeutique de Denis Jaccard, et en France.",
+      "e4t": "Une spécialisation",
+      "e4": "Le poids, auprès de Marie-Thérèse Pontier, à Grenoble.",
+      "e5t": "Deux cabinets",
+      "e5": "À Morteau et à Maîche. Adhérente au Syndicat National des Hypnothérapeutes.",
+      "alt": "Microscope de laboratoire et carnet de notes près d'une fenêtre"
+    },
+    "approche": {
+      "surtitre": "Son approche",
+      "titre": "Douce, et",
+      "titreMot": "sur mesure",
+      "a1t": "Douce et non directive",
+      "a1": "Elle vous accompagne vers l'objectif que vous avez choisi, sans rien imposer.",
+      "a2t": "Personnalisée",
+      "a2": "Chaque séance est construite pour vous, à partir de ce qui vous amène.",
+      "a3t": "Bienveillante",
+      "a3": "Un cadre bienveillant, où rien ne se fait contre votre volonté."
+    },
+    "ecrits": {
+      "surtitre": "Elle écrit",
+      "titre": "Des articles pour",
+      "titreMot": "comprendre",
+      "texte": "Laëtitia a publié une série d'articles sur l'hypnose en 2020 : l'intuition, la métaphore, l'hypnose au cabinet dentaire ou dans l'art.",
+      "video": "Voir un reportage sur l'hypnose",
+      "a1": "L'intuition ou le moment « Eurêka »",
+      "d1": "juin 2020",
+      "a2": "Que se passe-t-il quand on est sous hypnose ?",
+      "d2": "juin 2020",
+      "a3": "Völcanö, une métaphore volcanique",
+      "d3": "mai 2020",
+      "a4": "L'hypnose pour redonner le sourire au chirurgien-dentiste",
+      "d4": "avril 2020",
+      "a5": "L'hypnose et l'art",
+      "d5": "avril 2020"
+    },
+    "appel": {
+      "titre": "Faire",
+      "titreMot": "connaissance",
+      "texte": "Le premier échange commence au téléphone : le secrétariat fixe votre rendez-vous."
+    }
+  },
+  "contact": {
+    "tete": {
+      "surtitre": "Contact et rendez-vous",
+      "titre": "06 70 02 11 36",
+      "texte": "Le secrétariat prend les rendez-vous pour les deux cabinets, à Morteau et à Maîche.",
+      "info": "Séance adulte 80 € · enfant 70 €",
+      "email": "Par e-mail :",
+      "action": "Appeler le secrétariat"
+    },
+    "cabinets": {
+      "surtitre": "Les cabinets",
+      "titre": "Morteau ou",
+      "titreMot": "Maîche"
+    },
+    "formulaire": {
+      "surtitre": "Demande de rendez-vous",
+      "titre": "Trois questions, puis le secrétariat vous",
+      "titreMot": "rappelle",
+      "texte": "Le formulaire est une démonstration : rien n'est envoyé.",
+      "e1": "Votre demande",
+      "q1": "Qu'est-ce qui vous amène ?",
+      "autre": "Autre chose",
+      "e2": "Où et pour qui",
+      "q2": "Où et pour qui ?",
+      "cabinet": "Cabinet",
+      "indifferent": "Peu importe",
+      "pourQui": "La séance est pour",
+      "adulte": "Un adulte",
+      "adulteNote": "80 €",
+      "enfant": "Un enfant",
+      "enfantNote": "70 €, dès 3 ans",
+      "e3": "Vos coordonnées",
+      "q3": "Comment vous joindre ?",
+      "nom": "Nom et prénom",
+      "tel": "Téléphone",
+      "email": "E-mail (facultatif)",
+      "message": "Un mot sur votre demande (facultatif)",
+      "donnees": "Vos coordonnées servent seulement à vous rappeler pour fixer le rendez-vous. Politique de confidentialité : à compléter.",
+      "accord": "J'accepte que le secrétariat me rappelle.",
+      "e4": "Récapitulatif",
+      "q4": "Vérifiez votre demande",
+      "retour": "Retour",
+      "continuer": "Continuer",
+      "envoyer": "Envoyer la demande",
+      "merci": "Demande prête",
+      "fin": "Ceci est une démonstration : rien n'a été envoyé. Sur le vrai site, le secrétariat vous rappellera.",
+      "recommencer": "Nouvelle demande"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page s'est perdue dans la",
+    "titreMot": "brume",
+    "texte": "Elle n'existe pas ou plus. Revenez à l'accueil, ou appelez le secrétariat au 06 70 02 11 36.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Sentier qui se perd dans la brume entre les sapins"
+  }
+}

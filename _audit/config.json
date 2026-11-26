@@ -1,0 +1,12 @@
+{
+  "siteActuel": "www.cabinet-ramel-hypnose.com",
+  "pagesTypes": ["/", "/accompagnements", "/la-seance", "/laetitia-ramel", "/contact"],
+  "effets": ["brume", "trois-temps", "carte-cabinets", "souffle", "deroule", "parcours", "rature", "amande", "cout-tabac"],
+  "grille": {
+    "dispenses": {
+      "manipuler": "v11 : pas d'objet à manipuler obligatoire ; le calculateur du coût du tabac et la demande de rendez-vous servent le visiteur",
+      "fil": "v11 : pas de fil décoratif ; la brume et le regard (intro, voile) relient le site",
+      "retour": "v11 : conseil seulement"
+    }
+  }
+}

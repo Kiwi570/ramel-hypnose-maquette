@@ -1,0 +1,1122 @@
+{
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Pâturages et forêts de sapins dans la brume d'un matin d'automne",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "cfe3006f4b1fb519",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 50%"
+    },
+    "cadrage": "48% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 24028,
+      "grok/accueil-ouverture-1280.webp": 91230,
+      "grok/accueil-ouverture-1920.webp": 154832,
+      "grok/accueil-ouverture-mobile-640.webp": 93490,
+      "grok/accueil-ouverture-mobile-1080.webp": 190288
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Pâturages et forêts de sapins dans la brume d'un matin d'automne\", cadrage: '48% 45%', cadrageMobile: '51% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/famille-habitudes": {
+    "nom": "grok/famille-habitudes",
+    "source": "recu/grok/famille-habitudes.jpg",
+    "role": "galerie",
+    "alt": "Fenêtre grande ouverte sur une forêt de sapins au lever du soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fdeb0d701a776a76",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 205,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-habitudes-640.webp",
+      "grok/famille-habitudes-960.webp",
+      "grok/famille-habitudes-1320.webp"
+    ],
+    "poids": {
+      "grok/famille-habitudes-640.webp": 47460,
+      "grok/famille-habitudes-960.webp": 99968,
+      "grok/famille-habitudes-1320.webp": 164956
+    },
+    "media": "c.media({ nom: 'grok/famille-habitudes', alt: \"Fenêtre grande ouverte sur une forêt de sapins au lever du soleil\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/famille-peurs": {
+    "nom": "grok/famille-peurs",
+    "source": "recu/grok/famille-peurs.jpg",
+    "role": "galerie",
+    "alt": "Passerelle en bois au-dessus d'une rivière calme dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0908afdd9e33bc72",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "52% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-peurs-640.webp",
+      "grok/famille-peurs-960.webp",
+      "grok/famille-peurs-1320.webp"
+    ],
+    "poids": {
+      "grok/famille-peurs-640.webp": 101884,
+      "grok/famille-peurs-960.webp": 211554,
+      "grok/famille-peurs-1320.webp": 266142
+    },
+    "media": "c.media({ nom: 'grok/famille-peurs', alt: \"Passerelle en bois au-dessus d'une rivière calme dans la brume\", cadrage: '52% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/famille-confiance": {
+    "nom": "grok/famille-confiance",
+    "source": "recu/grok/famille-confiance.jpg",
+    "role": "galerie",
+    "alt": "Silhouette de dos sur un belvédère, face à une vallée dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5c9fd3e1b9fb86e8",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 264,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-confiance-640.webp",
+      "grok/famille-confiance-960.webp",
+      "grok/famille-confiance-1320.webp"
+    ],
+    "poids": {
+      "grok/famille-confiance-640.webp": 65038,
+      "grok/famille-confiance-960.webp": 131508,
+      "grok/famille-confiance-1320.webp": 218588
+    },
+    "media": "c.media({ nom: 'grok/famille-confiance', alt: \"Silhouette de dos sur un belvédère, face à une vallée dans la brume\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/famille-epreuves": {
+    "nom": "grok/famille-epreuves",
+    "source": "recu/grok/famille-epreuves.jpg",
+    "role": "galerie",
+    "alt": "Ponton de bois sur un lac immobile au crépuscule",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1e10e40f97f6db50",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-epreuves-640.webp",
+      "grok/famille-epreuves-960.webp",
+      "grok/famille-epreuves-1320.webp"
+    ],
+    "poids": {
+      "grok/famille-epreuves-640.webp": 43416,
+      "grok/famille-epreuves-960.webp": 87758,
+      "grok/famille-epreuves-1320.webp": 139610
+    },
+    "media": "c.media({ nom: 'grok/famille-epreuves', alt: \"Ponton de bois sur un lac immobile au crépuscule\", cadrage: '55% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/famille-corps": {
+    "nom": "grok/famille-corps",
+    "source": "recu/grok/famille-corps.jpg",
+    "role": "galerie",
+    "alt": "Couverture de laine et tasse de tisane sur un rebord de fenêtre en hiver",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "32607208432b1468",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "47% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-corps-640.webp",
+      "grok/famille-corps-960.webp",
+      "grok/famille-corps-1320.webp"
+    ],
+    "poids": {
+      "grok/famille-corps-640.webp": 64006,
+      "grok/famille-corps-960.webp": 120438,
+      "grok/famille-corps-1320.webp": 185816
+    },
+    "media": "c.media({ nom: 'grok/famille-corps', alt: \"Couverture de laine et tasse de tisane sur un rebord de fenêtre en hiver\", cadrage: '47% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/famille-naissance": {
+    "nom": "grok/famille-naissance",
+    "source": "recu/grok/famille-naissance.jpg",
+    "role": "galerie",
+    "alt": "Bulles de savon dans la lumière au-dessus d'un pré fleuri",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "08c527896fe2b2a4",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-naissance-640.webp",
+      "grok/famille-naissance-960.webp",
+      "grok/famille-naissance-1320.webp"
+    ],
+    "poids": {
+      "grok/famille-naissance-640.webp": 72718,
+      "grok/famille-naissance-960.webp": 127892,
+      "grok/famille-naissance-1320.webp": 191692
+    },
+    "media": "c.media({ nom: 'grok/famille-naissance', alt: \"Bulles de savon dans la lumière au-dessus d'un pré fleuri\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/ressentir": {
+    "nom": "grok/ressentir",
+    "source": "recu/grok/ressentir.jpg",
+    "role": "section-fond",
+    "alt": "Lac immobile au lever du jour, brume légère sur l'eau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "0eefa7b7a4344586",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 56%"
+    },
+    "cadrage": "52% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 22.2,
+      "l": 100,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ressentir-640.webp",
+      "grok/ressentir-1280.webp",
+      "grok/ressentir-1920.webp",
+      "grok/ressentir-2560.webp",
+      "grok/ressentir-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/ressentir-640.webp": 9032,
+      "grok/ressentir-1280.webp": 26176,
+      "grok/ressentir-1920.webp": 45482,
+      "grok/ressentir-2560.webp": 66108,
+      "grok/ressentir-mobile-640.webp": 15930
+    },
+    "media": "c.media({ nom: 'grok/ressentir', alt: \"Lac immobile au lever du jour, brume légère sur l'eau\", cadrage: '52% 56%', cadrageMobile: '50% 56%', sizes: '100vw' })"
+  },
+  "grok/seance-ouverture": {
+    "nom": "grok/seance-ouverture",
+    "source": "recu/grok/seance-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Fauteuil en lin près d'une fenêtre, dans une pièce calme",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "830ddc6b00db1738",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1320
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "35% 44%"
+    },
+    "cadrage": "35% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 1.4,
+      "l": 95.5,
+      "h": 98.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 224,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/seance-ouverture-640.webp",
+      "grok/seance-ouverture-960.webp",
+      "grok/seance-ouverture-1320.webp",
+      "grok/seance-ouverture-mobile-640.webp",
+      "grok/seance-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/seance-ouverture-640.webp": 71446,
+      "grok/seance-ouverture-960.webp": 148624,
+      "grok/seance-ouverture-1320.webp": 240496,
+      "grok/seance-ouverture-mobile-640.webp": 80814,
+      "grok/seance-ouverture-mobile-1080.webp": 200800
+    },
+    "media": "c.media({ nom: 'grok/seance-ouverture', alt: \"Fauteuil en lin près d'une fenêtre, dans une pièce calme\", cadrage: '35% 50%', cadrageMobile: '35% 44%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accompagnements-ouverture": {
+    "nom": "grok/accompagnements-ouverture",
+    "source": "recu/grok/accompagnements-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Sentier dans une forêt de sapins traversée de rayons de soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "57207da8cd966d3a",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 32%"
+    },
+    "cadrage": "54% 42%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 62.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accompagnements-ouverture-640.webp",
+      "grok/accompagnements-ouverture-1280.webp",
+      "grok/accompagnements-ouverture-1920.webp",
+      "grok/accompagnements-ouverture-mobile-640.webp",
+      "grok/accompagnements-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accompagnements-ouverture-640.webp": 36070,
+      "grok/accompagnements-ouverture-1280.webp": 130804,
+      "grok/accompagnements-ouverture-1920.webp": 219012,
+      "grok/accompagnements-ouverture-mobile-640.webp": 87936,
+      "grok/accompagnements-ouverture-mobile-1080.webp": 158872
+    },
+    "media": "c.media({ nom: 'grok/accompagnements-ouverture', alt: \"Sentier dans une forêt de sapins traversée de rayons de soleil\", cadrage: '54% 42%', cadrageMobile: '50% 32%', sizes: '100vw', priorite: true })"
+  },
+  "grok/laetitia-parcours": {
+    "nom": "grok/laetitia-parcours",
+    "source": "recu/grok/laetitia-parcours.jpg",
+    "role": "vignette",
+    "alt": "Microscope de laboratoire et carnet de notes près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "37e65fa29e313c07",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/laetitia-parcours-640.webp",
+      "grok/laetitia-parcours-800.webp"
+    ],
+    "poids": {
+      "grok/laetitia-parcours-640.webp": 29152,
+      "grok/laetitia-parcours-800.webp": 42798
+    },
+    "media": "c.media({ nom: 'grok/laetitia-parcours', alt: \"Microscope de laboratoire et carnet de notes près d'une fenêtre\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Sentier qui se perd dans la brume entre les sapins",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "21f619f5c3507c41",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 40%"
+    },
+    "cadrage": "46% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1920.webp",
+      "grok/404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 44742,
+      "grok/404-1280.webp": 159592,
+      "grok/404-1920.webp": 260766,
+      "grok/404-mobile-640.webp": 63404
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Sentier qui se perd dans la brume entre les sapins\", cadrage: '46% 40%', cadrageMobile: '50% 40%', sizes: '100vw' })"
+  },
+  "laetitia-portrait": {
+    "nom": "laetitia-portrait",
+    "source": "recu/laetitia-ramel-bureau.jpg",
+    "role": "portrait",
+    "alt": "Laëtitia Ramel à son bureau, dans son cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c52f69cc38f28759",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 30%",
+    "sujet": {
+      "x": 34.8,
+      "y": 10.1,
+      "l": 31.3,
+      "h": 58.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 352,
+      "top": 0,
+      "width": 1297,
+      "height": 1621,
+      "source": [
+        2000,
+        1621
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "laetitia-portrait-480.webp",
+      "laetitia-portrait-800.webp",
+      "laetitia-portrait-1280.webp"
+    ],
+    "poids": {
+      "laetitia-portrait-480.webp": 31050,
+      "laetitia-portrait-800.webp": 69348,
+      "laetitia-portrait-1280.webp": 142418
+    },
+    "media": "c.media({ nom: 'laetitia-portrait', alt: \"Laëtitia Ramel à son bureau, dans son cabinet\", cadrage: '50% 30%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "cabinet-bureau": {
+    "nom": "cabinet-bureau",
+    "source": "recu/propos-hypnose.jpg",
+    "role": "vignette",
+    "alt": "Le cabinet : un fauteuil inclinable près de la fenêtre, le bureau en bois clair",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "11b7e66509fad606",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 40.6,
+      "l": 52.6,
+      "h": 37.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 4,
+      "top": 0,
+      "width": 1588,
+      "height": 1191,
+      "source": [
+        2000,
+        1191
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-bureau-640.webp",
+      "cabinet-bureau-1024.webp"
+    ],
+    "poids": {
+      "cabinet-bureau-640.webp": 27476,
+      "cabinet-bureau-1024.webp": 66178
+    },
+    "media": "c.media({ nom: 'cabinet-bureau', alt: \"Le cabinet : un fauteuil inclinable près de la fenêtre, le bureau en bois clair\", cadrage: '50% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "logo-snh": {
+    "nom": "logo-snh",
+    "source": "recu/logo-snh.png",
+    "role": "vignette",
+    "alt": "Syndicat National des Hypnothérapeutes (SNH)",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ecbeabb5ea99292d",
+    "ratio": "1:1",
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": "39% 49%",
+    "sujet": {
+      "x": 2.3,
+      "y": 28.1,
+      "l": 68.7,
+      "h": 54.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 781,
+      "height": 781,
+      "source": [
+        786,
+        781
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "786 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "logo-snh-240.webp",
+      "logo-snh-480.webp"
+    ],
+    "poids": {
+      "logo-snh-240.webp": 23240,
+      "logo-snh-480.webp": 53396
+    },
+    "media": "c.media({ nom: 'logo-snh', alt: \"Syndicat National des Hypnothérapeutes (SNH)\", cadrage: '39% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  }
+}

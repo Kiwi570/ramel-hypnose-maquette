@@ -1,0 +1,16 @@
+{
+ "id": "20261126-113732-complet-cible-partiel",
+ "date": "2026-11-26T11:40:28.328Z",
+ "niveau": "complet",
+ "pages": "/,/contact,/la-seance",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

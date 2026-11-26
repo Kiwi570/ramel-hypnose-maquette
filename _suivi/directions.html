@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramel Hypnose · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Castoro:ital@0;1&family=DM+Serif+Display:ital@0;1&family=Familjen+Grotesk:wght@500;700&family=Hanken+Grotesk:wght@400;600&family=Onest:wght@400;600&family=Schibsted+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE : planche de travail, calme et précise
+   IDEA : trois premiers écrans possibles, posés côte à côte comme des épreuves
+   PICTURE : chaque direction montre son premier écran en miniature
+   COLOUR and TYPE : chaque carte porte sa propre palette et ses polices
+   LAYOUT : une carte par direction, la miniature à gauche, les choix à droite */
+:root{color-scheme:light;--bg:#e9e9e6;--ink:#1d1f1e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+header{padding:28px max(4vw,16px) 8px}
+header h1{font:600 26px/1.15 "Hanken Grotesk",sans-serif;margin:0 0 4px}
+header p{margin:0;color:#4c524f;max-width:72ch}
+.dir{margin:18px max(4vw,16px);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--f);color:var(--t);box-shadow:0 1px 0 rgba(0,0,0,.05)}
+@media(max-width:900px){.dir{grid-template-columns:minmax(0,1fr)}}
+.mini{position:relative;min-height:400px;background:var(--s);color:var(--sf);overflow:hidden}
+.mini svg{position:absolute;inset:0;width:100%;height:100%}
+.mini .txt{position:absolute;left:7%;bottom:9%;right:7%}
+.mini .h{font-family:var(--ft);font-size:clamp(34px,4.6vw,60px);line-height:1.02;margin:0}
+.mini .h em{color:var(--m)}
+.mini .sous{margin:12px 0 16px;font-family:var(--fx);font-size:15px;opacity:.9;max-width:36ch}
+.btn{display:inline-block;padding:11px 18px;border-radius:999px;background:var(--bt);color:var(--btt);font:600 14px var(--fx)}
+.cle{display:inline-block;margin-left:12px;font:14px var(--fx);opacity:.85}
+.nav{position:absolute;top:16px;left:7%;right:7%;display:flex;justify-content:space-between;font:600 13px var(--fx);opacity:.9}
+.info{padding:24px 26px 26px;font-family:var(--fx)}
+.info h2{font-family:var(--ft);font-weight:400;font-size:32px;line-height:1.05;margin:0 0 2px}
+.info h2 em{color:var(--a)}
+.tag{display:inline-block;font:600 12px var(--fx);padding:3px 9px;border-radius:99px;background:var(--a);color:#fff;margin-bottom:10px}
+.lede{margin:4px 0 14px;font-size:15px}
+.pal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.pal div{border-radius:8px;padding:34px 8px 7px;font-size:12px;line-height:1.3;border:1px solid rgba(0,0,0,.08)}
+.pal b{display:block;font-weight:600}
+dl{margin:0;display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:6px 12px;font-size:14px}
+dt{font-weight:600}
+dd{margin:0}
+.ty{font-family:var(--ft);font-size:20px}
+@media(max-width:520px){.pal{grid-template-columns:repeat(2,minmax(0,1fr))}dl{grid-template-columns:minmax(0,1fr)}dt{margin-top:6px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Cabinet Ramel · trois directions pour la maquette</h1>
+<p>Laëtitia Ramel, hypnose ericksonienne à Morteau et Maîche. Chaque carte montre le premier écran de l'accueil en miniature, la palette avec ses contrastes mesurés et l'ouverture instant par instant.</p>
+</header>
+
+<!-- A -->
+<section class="dir" style="--f:#EEF1EC;--t:#1B2A27;--s:#16312C;--sf:#EEF1EC;--a:#1F5E66;--m:#E6C57A;--bt:#EEF1EC;--btt:#16312C;--ft:'Castoro',serif;--fx:'Hanken Grotesk',sans-serif">
+<div class="mini">
+<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd9d2"/><stop offset=".55" stop-color="#f1e6c8"/><stop offset="1" stop-color="#8fa79b"/></linearGradient>
+<linearGradient id="brume" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="oeil"><path d="M40 135 Q300 -45 560 135 Q300 300 40 135Z"/></clipPath>
+<g id="sapin"><path d="M0 0 L-9 22 L-4 22 L-13 44 L13 44 L4 22 L9 22Z"/></g>
+</defs>
+<g clip-path="url(#oeil)">
+<rect width="600" height="400" fill="url(#ciel)"/>
+<path d="M0 160 Q150 120 300 146 T600 136 V400 H0Z" fill="#6f8a7d"/>
+<g fill="#2f4a40">
+<use href="#sapin" x="120" y="128"/><use href="#sapin" x="146" y="136"/><use href="#sapin" x="172" y="124"/><use href="#sapin" x="400" y="122"/><use href="#sapin" x="432" y="132"/><use href="#sapin" x="466" y="118"/>
+</g>
+<path d="M0 196 Q300 170 600 200 V400 H0Z" fill="#3f5c51"/>
+<rect y="128" width="600" height="56" fill="url(#brume)"/>
+</g>
+<path d="M40 135 Q300 -45 560 135 Q300 300 40 135Z" fill="none" stroke="#E6C57A" stroke-opacity=".5" stroke-width="1.5"/>
+</svg>
+<div class="nav"><span>Laëtitia Ramel</span><span>Accompagnements · La séance · Contact</span></div>
+<div class="txt">
+<p class="h">Vivez. Écoutez. <em>Ressentez.</em></p>
+<p class="sous">Hypnose ericksonienne à Morteau et Maîche. Vous êtes entre de bonnes mains.</p>
+<span class="btn">Appeler le 06 70 02 11 36</span><span class="cle">Séance adulte 80 €</span>
+</div>
+</div>
+<div class="info">
+<span class="tag">Recommandé</span>
+<h2>A · Ouvrez <em>les yeux</em></h2>
+<p class="lede">Le Haut-Doubs au petit matin, vu à travers un regard qui s'ouvre. Clair et calme, ancré dans le Val de Morteau, une ouverture forte en vert sapin.</p>
+<div class="pal">
+<div style="background:#EEF1EC"><b>Brume</b>#EEF1EC · fond</div>
+<div style="background:#16312C;color:#EEF1EC"><b>Sapin nuit</b>#16312C · ouverture, tarifs, appel</div>
+<div style="background:#1F5E66;color:#fff"><b>Bleu Doubs</b>#1F5E66 · boutons 7,4:1</div>
+<div style="background:#E6C57A;color:#16312C"><b>Lueur</b>#E6C57A · mot sur sapin 8,4:1</div>
+</div>
+<dl>
+<dt>Polices</dt><dd><span class="ty">Castoro <em>italique</em></span> pour les titres, Hanken Grotesk pour le texte</dd>
+<dt>Ouverture</dt><dd>0 s écran sapin, deux paupières closes. 0,5 s elles s'entrouvrent sur la lumière. 1,2 s elles s'ouvrent en grand sur le Val de Morteau, la brume glisse. 2 s le titre se pose ligne à ligne. 2,6 s bouton et prix.</dd>
+<dt>Entre les pages</dt><dd>Un clignement : les paupières se ferment, le nom de la page passe, elles se rouvrent.</dd>
+<dt>Accueil</dt><dd>Ouverture · Laëtitia et son parcours · 11 accompagnements filtrables · une séance en trois temps · ce que l'on ressent · tarifs et mutuelle · les deux cabinets sur une carte · questions · appel final.</dd>
+<dt>Animations</dt><dd>Brume en parallaxe, titres en lignes, cartes en cascade, trait des trois temps, prix qui défilent, carte qui se dessine, boutons magnétiques.</dd>
+<dt>Niveau visé</dt><dd>Ice Attitude : la nature du lieu, une ouverture tirée du métier.</dd>
+</dl>
+</div>
+</section>
+
+<!-- B -->
+<section class="dir" style="--f:#F2EFF7;--t:#1E1B3A;--s:#1E1B3A;--sf:#F2EFF7;--a:#5B48B2;--m:#F3B596;--bt:#5B48B2;--btt:#fff;--ft:'DM Serif Display',serif;--fx:'Onest',sans-serif">
+<div class="mini">
+<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="lune" cx=".72" cy=".34" r=".5"><stop offset="0" stop-color="#5B48B2" stop-opacity=".65"/><stop offset="1" stop-color="#1E1B3A" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="400" fill="url(#lune)"/>
+<circle cx="432" cy="136" r="92" fill="#F3B596" fill-opacity=".14"/>
+<g font-family="DM Serif Display" font-style="italic" fill="#F2EFF7" fill-opacity=".38" font-size="22">
+<text x="70" y="70">respirer</text><text x="350" y="58">se poser</text><text x="250" y="150">laisser venir</text><text x="470" y="214">écouter</text>
+</g>
+</svg>
+<div class="nav"><span>Laëtitia Ramel</span><span>Accompagnements · La séance · Contact</span></div>
+<div class="txt">
+<p class="h">Vivez. Écoutez. <em>Ressentez.</em></p>
+<p class="sous">Hypnose ericksonienne à Morteau et Maîche, avec Laëtitia Ramel.</p>
+<span class="btn">Prendre rendez-vous</span><span class="cle">Séance adulte 80 €</span>
+</div>
+</div>
+<div class="info">
+<h2>B · <em>Rêverie</em></h2>
+<p class="lede">L'hypnose comme une rêverie éveillée. Lavande et nuit indigo, des mots qui flottent puis se posent. Plus onirique, moins ancré dans le lieu.</p>
+<div class="pal">
+<div style="background:#F2EFF7"><b>Lavande</b>#F2EFF7 · fond</div>
+<div style="background:#1E1B3A;color:#F2EFF7"><b>Nuit</b>#1E1B3A · ouverture, appel</div>
+<div style="background:#5B48B2;color:#fff"><b>Crépuscule</b>#5B48B2 · boutons 7,0:1</div>
+<div style="background:#F3B596;color:#1E1B3A"><b>Pêche</b>#F3B596 · mot sur nuit 9,3:1</div>
+</div>
+<dl>
+<dt>Polices</dt><dd><span class="ty">DM Serif Display <em>italique</em></span> et Onest</dd>
+<dt>Ouverture</dt><dd>0 s nuit. 0,5 s des mots dérivent lentement (respirer, écouter…). 1,2 s ils se rassemblent en « Vivez. Écoutez. Ressentez. ». 2 s une photo de lac au crépuscule s'ouvre en cercle. 2,6 s bouton et prix.</dd>
+<dt>Entre les pages</dt><dd>Une nappe violette qui ondule et passe.</dd>
+<dt>Niveau visé</dt><dd>Laure Polin : sobre, sombre et minimal, grandes images.</dd>
+</dl>
+</div>
+</section>
+
+<!-- C -->
+<section class="dir" style="--f:#F6F4EF;--t:#13203A;--s:#F6F4EF;--sf:#13203A;--a:#0E7166;--m:#0E7166;--bt:#0E7166;--btt:#fff;--ft:'Familjen Grotesk',sans-serif;--fx:'Schibsted Grotesk',sans-serif">
+<div class="mini">
+<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect x="360" y="50" width="210" height="70" rx="10" fill="#13203A"/>
+<path d="M30 84 C45 60 60 108 75 84 S105 66 120 84 S150 98 165 84 S200 80 230 84 S300 85 360 84" fill="none" stroke="#0E7166" stroke-width="3"/>
+<path d="M360 84 H570" stroke="#86D9C6" stroke-width="3"/>
+</svg>
+<div class="nav"><span>Laëtitia Ramel</span><span>Accompagnements · La séance · Contact</span></div>
+<div class="txt">
+<p class="h" style="font-weight:700;letter-spacing:-.02em;font-size:clamp(32px,4vw,50px)">Vivez. Écoutez. <em style="font-style:normal">Ressentez.</em></p>
+<p class="sous">Hypnose ericksonienne à Morteau et Maîche, par une praticienne formée en Suisse et en France.</p>
+<span class="btn">Appeler le secrétariat</span><span class="cle">Séance adulte 80 €</span>
+</div>
+</div>
+<div class="info">
+<h2 style="font-weight:700">C · La voix <em style="font-style:normal">qui guide</em></h2>
+<p class="lede">Moderne et typographique, pour rassurer les sceptiques : la séance guidée par la voix, une onde agitée qui s'apaise. Ivoire, encre et vert d'eau.</p>
+<div class="pal">
+<div style="background:#F6F4EF"><b>Ivoire</b>#F6F4EF · fond</div>
+<div style="background:#13203A;color:#F6F4EF"><b>Encre</b>#13203A · bandes, appel</div>
+<div style="background:#0E7166;color:#fff"><b>Vert d'eau</b>#0E7166 · boutons 5,9:1</div>
+<div style="background:#86D9C6;color:#13203A"><b>Menthe</b>#86D9C6 · mot sur encre 9,9:1</div>
+</div>
+<dl>
+<dt>Polices</dt><dd><span class="ty" style="font-weight:700">Familjen Grotesk</span> très grande et Schibsted Grotesk</dd>
+<dt>Ouverture</dt><dd>0 s une ligne d'onde agitée traverse l'écran. 1 s elle s'apaise au rythme d'une respiration. 1,8 s elle devient l'horizon d'une grande photo. 2,4 s titre, bouton et prix.</dd>
+<dt>Entre les pages</dt><dd>L'onde traverse l'écran et le recouvre.</dd>
+<dt>Niveau visé</dt><dd>Fit-Tri : un seul système net, des outils utiles.</dd>
+</dl>
+</div>
+</section>
+</body>
+</html>
