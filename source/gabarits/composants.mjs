@@ -2,11 +2,12 @@
 import { html, brut } from '../../outils/gabarit.mjs';
 
 /* Titre de section : surtitre, titre avec un mot en italique, texte facultatif. */
-export function titre(c, base, { texte = false, niveau = 'h2', classe = '' } = {}) {
+export function titre(c, base, { texte = false, niveau = 'h2', classe = '', accent = false } = {}) {
   const h = niveau;
+  /* Le mot en italique coloré est réservé aux ouvertures et à quelques temps forts (accent: true). */
   return html`<header class="tete-section ${classe}">
   <p class="surtitre" data-anime>${c.t(`${base}.surtitre`)}</p>
-  ${brut(`<${h} data-anime="lignes">`)}${c.t(`${base}.titre`)} <em>${c.t(`${base}.titreMot`)}</em>${brut(`</${h}>`)}
+  ${brut(`<${h} data-anime="lignes">`)}${c.t(`${base}.titre`)} ${accent ? html`<em>${c.t(`${base}.titreMot`)}</em>` : c.t(`${base}.titreMot`)}${brut(`</${h}>`)}
   ${texte ? html`<p class="tete-texte" data-anime>${c.t(`${base}.texte`)}</p>` : ''}
 </header>`;
 }
@@ -68,4 +69,13 @@ export function appel(c, base) {
     <p class="appel-suite" data-anime><span class="email">${c.site.contact.email}</span>${c.lien('contact', { ancre: 'rendez-vous', classe: 'bouton bouton--clair', texte: c.t('accueil.appel.demande') })}</p>
   </div>
 </section>`;
+}
+
+/* Tarifs en une bande : deux prix en très grand, la mutuelle à côté. */
+export function bandePrix(c, { lien = true, mutuelle = true } = {}) {
+  return html`<div class="bande-prix" data-anime="cascade">
+  <p class="bande-item"><span class="bande-nom">${c.t('commun.prix.adulte')}</span><strong class="bande-montant" data-prix><span data-compteur="80">80</span> €</strong></p>
+  <p class="bande-item"><span class="bande-nom">${c.t('commun.prix.enfant')}<small>${c.t('commun.prix.enfantNote')}</small></span><strong class="bande-montant" data-prix><span data-compteur="70">70</span> €</strong></p>
+  ${mutuelle ? html`<div class="bande-mutuelle"><p>${c.t('commun.prix.mutuelle')}</p>${lien ? html`<p>${c.lien('la-seance', { ancre: 'tarifs', classe: 'lien-fleche', texte: c.t('accueil.tarifs.lien') })}</p>` : ''}</div>` : ''}
+</div>`;
 }

@@ -1,0 +1,19 @@
+{
+  "profils": [
+    { "id": "moi", "libelle": { "fr": "Pour moi" }, "choix": [
+      { "theme": "tabac", "libelle": { "fr": "Arrêter de fumer" } },
+      { "theme": "poids", "libelle": { "fr": "Perdre du poids" } },
+      { "theme": "phobies", "libelle": { "fr": "Une peur, une phobie" } },
+      { "theme": "estime", "libelle": { "fr": "Manquer de confiance" } },
+      { "theme": "performances", "libelle": { "fr": "Un examen, un entretien" } },
+      { "theme": "deuil", "libelle": { "fr": "Un deuil, un choc" } },
+      { "theme": "douleurs", "libelle": { "fr": "Des douleurs, des allergies" } },
+      { "theme": "metaphore", "libelle": { "fr": "Comprendre mon histoire" } }
+    ] },
+    { "id": "enfant", "libelle": { "fr": "Pour mon enfant" }, "choix": [] , "direct": "enfants" },
+    { "id": "grossesse", "libelle": { "fr": "Grossesse, désir d'enfant" }, "choix": [
+      { "theme": "accouchement", "libelle": { "fr": "Préparer l'accouchement" } },
+      { "theme": "fiv", "libelle": { "fr": "FIV, PMA, adoption" } }
+    ] }
+  ]
+}

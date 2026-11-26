@@ -642,3 +642,87 @@ html:not(.js) .tete-scindee { min-height: calc(100svh - 130px); }
 @media (max-width: 1199px) { .fpe__repere:not(.est-actif) .fpe__nom { display: none; } }
 /* Écrans d'ordinateur très bas (1000×560) : la séance garde titre, bouton et prix dans le premier écran. */
 @media (max-height: 620px) and (min-width: 761px) { .scindee-texte .tete-cote > p { display: none; } .scindee-texte { padding-block: 20px; } }
+
+/* ---------- v2 ---------- */
+/* Œil du logo : il cligne toutes les 9 secondes (signature du site, sur chaque page). */
+.oeil { width: 40px; height: 40px; flex: none; overflow: visible; transform-origin: 50% 50%; animation: oeil-cligne 9s ease-in-out 3s infinite; }
+.oeil-contour { fill: none; stroke: var(--bleu); stroke-width: 2.4; stroke-linejoin: round; }
+.oeil-iris circle { fill: var(--sapin); }
+.oeil-iris .oeil-reflet { fill: var(--lueur); }
+@keyframes oeil-cligne { 0%, 95.5%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.08); } 98.5% { transform: scaleY(1); } }
+/* Numéro de téléphone dans l'en-tête, sur les grands écrans. */
+.entete-tel { display: none; align-items: center; min-height: 44px; padding-inline: 4px; font-weight: 600; color: var(--sapin); text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.entete-tel::before { content: ''; width: 9px; height: 9px; margin-right: 8px; border-radius: 50%; background: var(--bleu); }
+.entete-tel:hover { color: var(--bleu); }
+@media (min-width: 1200px) { html:not(.nav-deux-rangees):not(.nav-compacte) .entete-tel { display: inline-flex; } }
+/* Ouverture de l'accueil sur téléphone : une phrase courte au lieu du paragraphe. */
+.hero-court { display: none; max-width: 30em; color: #DCE4DE; font-size: 1.05rem; }
+@media (max-width: 760px) { .hero-intro { display: none; } .hero-court { display: block; } }
+/* Tarifs en une bande : deux prix en très grand, la mutuelle à côté. */
+.tarifs-bande-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: clamp(24px, 5vw, 80px); align-items: end; }
+.tarifs-bande-grille .tete-section { margin-bottom: 0; }
+.bande-prix { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 0; align-items: end; border-top: 1px solid var(--ligne); }
+.bande-item { margin: 0; display: grid; gap: 6px; padding: 22px clamp(20px, 3vw, 44px) 4px 0; }
+.bande-item + .bande-item { padding-left: clamp(20px, 3vw, 44px); border-left: 1px solid var(--ligne); }
+.bande-nom { display: grid; font-weight: 600; }
+.bande-nom small { font-weight: 400; font-size: .9rem; color: var(--doux-clair); }
+.bande-montant { font-family: var(--police-titres); font-weight: 400; font-size: clamp(3.6rem, 2.6rem + 4vw, 6.4rem); line-height: 1; color: var(--lueur); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bande-montant span { display: inline-block; min-width: 1.05em; }
+.bande-mutuelle { padding: 22px 0 4px clamp(20px, 3vw, 44px); border-left: 1px solid var(--ligne); color: var(--doux-clair); }
+.bande-mutuelle p { margin: 0 0 8px; max-width: 30em; }
+.bande-boite { padding: clamp(8px, 2vw, 16px) clamp(20px, 3vw, 40px) clamp(20px, 3vw, 32px); border-radius: var(--rayon); }
+.bande-boite .bande-prix { grid-template-columns: auto auto; border-top: 0; justify-content: start; }
+@media (max-width: 1000px) { .tarifs-bande-grille { grid-template-columns: minmax(0, 1fr); align-items: start; } }
+@media (max-width: 640px) {
+  .bande-prix { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .bande-mutuelle { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--ligne); padding: 18px 0 0; margin-top: 18px; }
+  .bande-item { padding-right: 12px; }
+  .bande-item + .bande-item { padding-left: 16px; }
+  .bande-montant { font-size: clamp(3rem, 15vw, 4rem); }
+}
+/* Trouver mon accompagnement (accueil) : questions à gauche, fiche à droite. Sans JavaScript, masqué (les familles suivent). */
+.orientation { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 0; margin: 0 0 clamp(32px, 4vw, 56px); border-radius: var(--rayon); overflow: hidden; background: var(--blanc); box-shadow: 0 24px 60px -40px rgba(22, 49, 44, .55); }
+html:not(.js) .orientation, html.secours .orientation { display: none; }
+.orientation-questions { padding: clamp(24px, 3vw, 40px); }
+.orientation-titre { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); margin-bottom: .6em; }
+.orientation-q { margin: 18px 0 10px; font-weight: 600; color: var(--doux); }
+.pastilles { display: flex; flex-wrap: wrap; gap: 8px; }
+.pastille { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--ligne); background: var(--brume); color: var(--encre); font-weight: 500; transition: background-color .2s, border-color .2s, color .2s; }
+.pastille:hover { border-color: var(--bleu); }
+.pastille[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); color: var(--blanc); }
+.orientation-resultat { position: relative; padding: clamp(24px, 3vw, 40px); display: grid; align-content: center; min-height: 340px; }
+.orientation-fiche h4 { font-family: var(--police-titres); font-weight: 400; font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem); line-height: 1.08; margin: 0 0 .3em; color: var(--brume); }
+.orientation-fiche p { color: var(--doux-clair); }
+.orientation-pour { font-weight: 600; color: var(--lueur) !important; }
+.orientation-note { padding: 10px 14px; border-radius: 10px; background: rgba(238, 241, 236, .08); font-size: .95rem; }
+.orientation-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 18px 0 0; }
+.orientation-vide { text-align: center; justify-items: center; display: grid; }
+.orientation-vide p { max-width: 26em; }
+.orientation-oeil { width: 64px; height: 32px; margin: 0 auto 12px; border: 2px solid var(--lueur); border-radius: 50%; position: relative; }
+.orientation-oeil::after { content: ''; position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--lueur); }
+.famille.choisie .famille-lien { box-shadow: 0 0 0 3px var(--bleu), 0 18px 40px -28px rgba(22, 49, 44, .45); }
+@media (max-width: 860px) { .orientation { grid-template-columns: minmax(0, 1fr); } .orientation-resultat { min-height: 0; } }
+/* Vrai ou faux ? sur les idées reçues. */
+.idees-jeu { margin: -12px 0 20px; font-weight: 600; color: var(--bleu); }
+.idee-gauche { display: grid; gap: 12px; justify-items: start; }
+.vf { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.vf-bouton { min-height: 44px; min-width: 64px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--ligne); background: var(--blanc); font-weight: 600; }
+.vf-bouton:hover { border-color: var(--bleu); }
+.vf-bouton[aria-pressed="true"] { background: var(--sapin); border-color: var(--sapin); color: var(--brume); }
+.vf-retour { display: block; min-height: 1.4em; font-weight: 600; color: var(--bleu); flex-basis: 100%; }
+.vf-non .vf-retour { color: #7A4A12; }
+/* Approche de Laëtitia : trois colonnes sans cadre, un filet au-dessus (moins de cartes blanches identiques). */
+.approche-grille { gap: clamp(24px, 4vw, 56px); }
+.approche-carte { padding: 24px 0 0; border-radius: 0; background: transparent; border-top: 2px solid var(--sapin); }
+/* La séance sur téléphone : l'image en bandeau au-dessus du titre (le regard de l'intro s'ouvre sur elle). */
+@media (max-width: 760px) {
+  .tete-scindee { grid-template-rows: auto auto; padding-top: var(--entete-h); }
+  .tete-scindee .scindee-media { order: -2; height: 30svh; max-height: none; border-radius: 0 0 28px 28px; }
+  .scindee-texte { order: 0; padding-top: 20px; }
+}
+@media (max-width: 760px) and (max-height: 700px) { .tete-scindee .scindee-media { height: 24svh; } }
+
+.tarifs-bande-grille h2 { font-size: clamp(2.1rem, 1.4rem + 2.2vw, 3.4rem); }
+/* Corrections v2 (audit) : largeur du chiffre final réservée pendant le comptage, retour du jeu sans changement de hauteur. */
+.bande-montant span { min-width: 2ch; text-align: right; }
+.vf-retour { height: 1.5em; min-height: 0; line-height: 1.5; white-space: nowrap; }

@@ -1,0 +1,16 @@
+{
+ "id": "20261126-134103-standard-cible-partiel",
+ "date": "2026-11-26T13:44:03.051Z",
+ "niveau": "standard",
+ "pages": "/,/la-seance",
+ "etapes": [
+  "fichiers",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

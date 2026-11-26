@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#16312C">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -70,12 +70,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="/" aria-label="Laëtitia Ramel, hypnose ericksonienne : accueil" data-libelle="Accueil">
-      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Laëtitia Ramel</span><small>Hypnose ericksonienne</small></span>
+      <svg class="oeil" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path class="oeil-contour" d="M3 20 C 11 9, 29 9, 37 20 C 29 31, 11 31, 3 20 Z"/><g class="oeil-iris"><circle cx="20" cy="20" r="6.2"/><circle class="oeil-reflet" cx="22.2" cy="17.8" r="1.7"/></g></svg><span class="entete-nom"><span>Laëtitia Ramel</span><small>Hypnose ericksonienne</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
       <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/la-seance" data-libelle="La séance" aria-current="page">La séance</a></li><li><a href="/laetitia-ramel" data-libelle="Laëtitia Ramel">Laëtitia Ramel</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <a class="entete-tel" href="tel:+33670021136"><span class="visuellement-cache">Appeler </span>06 70 02 11 36</a>
       <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -127,7 +128,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="deroule-cote">
       <header class="tete-section ">
   <p class="surtitre" data-anime>Le déroulé</p>
-  <h2 data-anime="lignes">Trois temps, <em>à votre rythme</em></h2>
+  <h2 data-anime="lignes">Trois temps, à votre rythme</h2>
 </header>
       <figure class="media deroule-media" data-anime="rideau" style="--cadrage:40% 55%;aspect-ratio:4 / 3">
   <picture>
@@ -161,19 +162,48 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="surtitre" data-anime>Idées reçues</p>
   <h2 data-anime="lignes">Ce que l&#39;hypnose <em>n&#39;est pas</em></h2>
 </header>
+    <p class="idees-jeu" data-anime>Vrai ou faux ? Répondez, puis lisez la réponse.</p>
     <ul class="idees-liste">
-      <li class="idee" data-anime>
-        <p class="idee-recue"><span class="idee-texte">Sous hypnose, on perd conscience.</span><span class="rature" aria-hidden="true" data-effet="rature"></span></p>
-        <p class="idee-reponse">Vous restez conscient pendant toute la séance, et vous entendez tout.</p>
-      </li><li class="idee" data-anime>
-        <p class="idee-recue"><span class="idee-texte">On peut me faire faire n&#39;importe quoi.</span><span class="rature" aria-hidden="true" data-effet="rature"></span></p>
-        <p class="idee-reponse">Non : l&#39;inconscient garde ses sécurités. Rien ne se fait contre votre volonté.</p>
-      </li><li class="idee" data-anime>
-        <p class="idee-recue"><span class="idee-texte">On peut rester bloqué.</span><span class="rature" aria-hidden="true" data-effet="rature"></span></p>
-        <p class="idee-reponse">Non : c&#39;est un état naturel, proche du début du sommeil, dont on sort à la fin de la séance.</p>
-      </li><li class="idee" data-anime>
-        <p class="idee-recue"><span class="idee-texte">C&#39;est comme à la télévision.</span><span class="rature" aria-hidden="true" data-effet="rature"></span></p>
-        <p class="idee-reponse">L&#39;hypnose thérapeutique est douce et non directive : rien à voir avec l&#39;hypnose de spectacle.</p>
+      <li class="idee" data-vf>
+        <div class="idee-gauche">
+          <p class="idee-recue"><span class="idee-texte">Sous hypnose, on perd conscience.</span><span class="rature" aria-hidden="true" data-effet="rature"></span><span class="rature rature-clic" aria-hidden="true"></span></p>
+          <div class="vf" role="group" aria-label="Vrai ou faux ? Répondez, puis lisez la réponse.">
+            <button type="button" class="vf-bouton" data-vf-choix="vrai" aria-pressed="false">Vrai</button>
+            <button type="button" class="vf-bouton" data-vf-choix="faux" aria-pressed="false">Faux</button>
+            <span class="vf-retour" aria-live="polite" data-bien="Bien vu : c&#39;est faux." data-non="Eh non : c&#39;est une idée reçue."></span>
+          </div>
+        </div>
+        <p class="idee-reponse" data-anime>Vous restez conscient pendant toute la séance, et vous entendez tout.</p>
+      </li><li class="idee" data-vf>
+        <div class="idee-gauche">
+          <p class="idee-recue"><span class="idee-texte">On peut me faire faire n&#39;importe quoi.</span><span class="rature" aria-hidden="true" data-effet="rature"></span><span class="rature rature-clic" aria-hidden="true"></span></p>
+          <div class="vf" role="group" aria-label="Vrai ou faux ? Répondez, puis lisez la réponse.">
+            <button type="button" class="vf-bouton" data-vf-choix="vrai" aria-pressed="false">Vrai</button>
+            <button type="button" class="vf-bouton" data-vf-choix="faux" aria-pressed="false">Faux</button>
+            <span class="vf-retour" aria-live="polite" data-bien="Bien vu : c&#39;est faux." data-non="Eh non : c&#39;est une idée reçue."></span>
+          </div>
+        </div>
+        <p class="idee-reponse" data-anime>Non : l&#39;inconscient garde ses sécurités. Rien ne se fait contre votre volonté.</p>
+      </li><li class="idee" data-vf>
+        <div class="idee-gauche">
+          <p class="idee-recue"><span class="idee-texte">On peut rester bloqué.</span><span class="rature" aria-hidden="true" data-effet="rature"></span><span class="rature rature-clic" aria-hidden="true"></span></p>
+          <div class="vf" role="group" aria-label="Vrai ou faux ? Répondez, puis lisez la réponse.">
+            <button type="button" class="vf-bouton" data-vf-choix="vrai" aria-pressed="false">Vrai</button>
+            <button type="button" class="vf-bouton" data-vf-choix="faux" aria-pressed="false">Faux</button>
+            <span class="vf-retour" aria-live="polite" data-bien="Bien vu : c&#39;est faux." data-non="Eh non : c&#39;est une idée reçue."></span>
+          </div>
+        </div>
+        <p class="idee-reponse" data-anime>Non : c&#39;est un état naturel, proche du début du sommeil, dont on sort à la fin de la séance.</p>
+      </li><li class="idee" data-vf>
+        <div class="idee-gauche">
+          <p class="idee-recue"><span class="idee-texte">C&#39;est comme à la télévision.</span><span class="rature" aria-hidden="true" data-effet="rature"></span><span class="rature rature-clic" aria-hidden="true"></span></p>
+          <div class="vf" role="group" aria-label="Vrai ou faux ? Répondez, puis lisez la réponse.">
+            <button type="button" class="vf-bouton" data-vf-choix="vrai" aria-pressed="false">Vrai</button>
+            <button type="button" class="vf-bouton" data-vf-choix="faux" aria-pressed="false">Faux</button>
+            <span class="vf-retour" aria-live="polite" data-bien="Bien vu : c&#39;est faux." data-non="Eh non : c&#39;est une idée reçue."></span>
+          </div>
+        </div>
+        <p class="idee-reponse" data-anime>L&#39;hypnose thérapeutique est douce et non directive : rien à voir avec l&#39;hypnose de spectacle.</p>
       </li>
     </ul>
   </div>
@@ -182,12 +212,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <header class="tete-section ">
   <p class="surtitre" data-anime>Tarifs et remboursement</p>
-  <h2 data-anime="lignes">Simple et <em>clair</em></h2>
+  <h2 data-anime="lignes">Simple et clair</h2>
 </header>
-    <div class="tarifs-grille" data-anime="cascade">
-      <div class="prix-carte"><p class="prix-nom">Séance adulte</p><p class="prix" data-prix><strong data-compteur="80">80</strong> €</p></div>
-      <div class="prix-carte"><p class="prix-nom">Séance enfant</p><p class="prix" data-prix><strong data-compteur="70">70</strong> €</p><p class="prix-note">moins de 18 ans, dès 3 ans</p></div>
-    </div>
+    <div class="bande-boite sombre"><div class="bande-prix" data-anime="cascade">
+  <p class="bande-item"><span class="bande-nom">Séance adulte</span><strong class="bande-montant" data-prix><span data-compteur="80">80</span> €</strong></p>
+  <p class="bande-item"><span class="bande-nom">Séance enfant<small>dès 3 ans, moins de 18 ans</small></span><strong class="bande-montant" data-prix><span data-compteur="70">70</span> €</strong></p>
+</div></div>
     <div class="mutuelle-grille" data-anime="cascade">
       <div class="mutuelle"><h3>Votre complémentaire santé</h3><p>Selon votre contrat, elle peut rembourser tout ou partie des séances, en général au titre du forfait « médecines douces ».</p></div><div class="mutuelle"><h3>L&#39;arrêt du tabac</h3><p>Souvent pris en charge, comme les substituts nicotiniques. Renseignez-vous auprès de votre mutuelle.</p></div>
       <div class="mutuelle mutuelle-snh"><figure class="media snh-logo" style="--cadrage:50% 50%">

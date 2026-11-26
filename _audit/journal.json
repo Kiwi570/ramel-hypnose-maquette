@@ -55,7 +55,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-11-26T12:41:45+01:00",
-          "fin": ""
+          "fin": "2026-11-26T12:42:06+01:00"
         }
       ],
       "attentes": [
@@ -98,6 +98,43 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Construction de toutes les pages pendant l'attente des images Grok ; aperçu validé du premier coup."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "accompagnements",
+        "la-seance",
+        "laetitia-ramel",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "v2 : améliorations de l'audit UX",
+          "budget": 60,
+          "debut": "2026-11-26T14:08:00+01:00",
+          "fin": "2026-11-26T14:13:00+01:00"
+        },
+        {
+          "etape": "audit v2 et livraison",
+          "budget": 35,
+          "debut": "2026-11-26T14:13:00+01:00",
+          "fin": "2026-11-26T14:50:46+01:00"
+        }
+      ],
+      "attentes": [],
+      "notes": "v2 demandée après l'audit complet UX et design (doc Claude)",
+      "audit": {
+        "niveau": "standard + passe des formats + contrôles ciblés",
+        "echecsPremierPassage": 3,
+        "relances": 3,
+        "corrections": [
+          "largeur du chiffre final des compteurs (CLS 0,139)",
+          "déclencheurs de rature posés sur des lignes en cours d'apparition"
+        ]
+      }
     }
   ]
 }

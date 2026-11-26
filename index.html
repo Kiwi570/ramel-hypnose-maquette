@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/castoro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#16312C">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -70,12 +70,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="/" aria-label="Laëtitia Ramel, hypnose ericksonienne : accueil" data-libelle="Accueil" aria-current="page">
-      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>Laëtitia Ramel</span><small>Hypnose ericksonienne</small></span>
+      <svg class="oeil" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path class="oeil-contour" d="M3 20 C 11 9, 29 9, 37 20 C 29 31, 11 31, 3 20 Z"/><g class="oeil-iris"><circle cx="20" cy="20" r="6.2"/><circle class="oeil-reflet" cx="22.2" cy="17.8" r="1.7"/></g></svg><span class="entete-nom"><span>Laëtitia Ramel</span><small>Hypnose ericksonienne</small></span>
     </a>
     <nav data-nav aria-label="Navigation principale">
       <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/la-seance" data-libelle="La séance">La séance</a></li><li><a href="/laetitia-ramel" data-libelle="Laëtitia Ramel">Laëtitia Ramel</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <a class="entete-tel" href="tel:+33670021136"><span class="visuellement-cache">Appeler </span>06 70 02 11 36</a>
       <a class="bouton" href="/contact#rendez-vous" data-libelle="Contact">Rendez-vous</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
@@ -115,6 +116,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="surtitre hero-surtitre" data-anime="gsap">Hypnose ericksonienne · Morteau et Maîche</p>
     <h1 class="hero-titre" data-anime="gsap"><span class="hl-masque"><span class="hl">Vivez.</span></span> <span class="hl-masque"><span class="hl">Écoutez.</span></span> <span class="hl-masque"><span class="hl"><em>Ressentez.</em></span></span></h1>
     <p class="hero-intro" data-anime="gsap">Laëtitia Ramel, Maître Praticienne en hypnose ericksonienne, vous reçoit dans le Haut-Doubs pour arrêter de fumer, apaiser une peur, prendre confiance ou traverser une épreuve. Vous êtes entre de bonnes mains.</p>
+    <p class="hero-court" data-anime="gsap">Avec Laëtitia Ramel, pour les adultes et les enfants dès 3 ans.</p>
     <div class="hero-actions" data-anime="gsap">
       <a class="bouton bouton--clair" href="tel:+33670021136" data-action-principale data-survol="magnetique">Appeler le 06 70 02 11 36</a>
       <a href="/contact#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Prendre rendez-vous</a>
@@ -126,11 +128,98 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <header class="tete-section ">
   <p class="surtitre" data-anime>Accompagnements</p>
-  <h2 data-anime="lignes">Ce qui vous <em>amène</em></h2>
+  <h2 data-anime="lignes">Ce qui vous amène</h2>
   <p class="tete-texte" data-anime>Onze accompagnements, en six familles. Chaque séance est construite pour vous, autour de l&#39;objectif que vous fixez ensemble.</p>
 </header>
+    <div class="orientation" data-orientation>
+  <div class="orientation-questions">
+    <h3 class="orientation-titre">Trouver mon accompagnement</h3>
+    <p class="orientation-q" id="orientation-pour">C&#39;est…</p>
+    <div class="pastilles" role="group" aria-labelledby="orientation-pour">
+      <button type="button" class="pastille" data-profil="moi" aria-pressed="true">Pour moi</button><button type="button" class="pastille" data-profil="enfant" data-direct="enfants" aria-pressed="false">Pour mon enfant</button><button type="button" class="pastille" data-profil="grossesse" aria-pressed="false">Grossesse, désir d&#39;enfant</button>
+    </div>
+    <p class="orientation-q" id="orientation-quoi" data-quoi>Ce qui vous amène</p>
+    <div class="pastilles" role="group" aria-labelledby="orientation-quoi" data-choix>
+      <button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="tabac" aria-pressed="false">Arrêter de fumer</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="poids" aria-pressed="false">Perdre du poids</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="phobies" aria-pressed="false">Une peur, une phobie</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="estime" aria-pressed="false">Manquer de confiance</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="performances" aria-pressed="false">Un examen, un entretien</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="deuil" aria-pressed="false">Un deuil, un choc</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="douleurs" aria-pressed="false">Des douleurs, des allergies</button><button type="button" class="pastille pastille--theme" data-pour-profil="moi" data-theme="metaphore" aria-pressed="false">Comprendre mon histoire</button><button type="button" class="pastille pastille--theme" data-pour-profil="grossesse" data-theme="accouchement" aria-pressed="false" hidden>Préparer l&#39;accouchement</button><button type="button" class="pastille pastille--theme" data-pour-profil="grossesse" data-theme="fiv" aria-pressed="false" hidden>FIV, PMA, adoption</button>
+    </div>
+  </div>
+  <div class="orientation-resultat sombre" role="region" aria-label="Résultat de la recherche d&#39;accompagnement" aria-live="polite">
+    <div class="orientation-fiche orientation-vide" data-resultat="vide"><p class="orientation-oeil" aria-hidden="true"></p><p>Choisissez ce qui vous amène : la fiche s&#39;affiche ici, avec un rendez-vous déjà préparé.</p><p><a href="/accompagnements" class="lien-fleche" data-libelle="Accompagnements">Voir les onze accompagnements</a></p></div>
+    <article class="orientation-fiche" data-resultat="tabac" hidden>
+      <p class="surtitre">Se libérer d&#39;une habitude</p>
+      <h4>Arrêter de fumer</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>La séance vise à défaire l&#39;automatisme de la cigarette, en travaillant aussi sur ce qui pourrait la remplacer : grignotage, nervosité. Une façon de reprendre la main sur votre énergie, votre santé et votre budget.</p>
+      <p class="orientation-note">Souvent pris en charge par les complémentaires santé, comme les substituts nicotiniques.</p>
+      <p class="orientation-actions"><a href="/contact?motif=tabac#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#habitudes" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="poids" hidden>
+      <p class="surtitre">Se libérer d&#39;une habitude</p>
+      <h4>Perdre du poids</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>Le travail porte sur ce qui freine : les pensées limitantes (« dans la famille, on a un métabolisme lent ») et ce qui « pèse » dans la vie. Laëtitia s&#39;est spécialisée sur le poids auprès de Marie-Thérèse Pontier, à Grenoble.</p>
+      <p class="orientation-actions"><a href="/contact?motif=poids#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#habitudes" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="phobies" hidden>
+      <p class="surtitre">Apaiser une peur</p>
+      <h4>Peurs et phobies</h4>
+      <p class="orientation-pour">Pour adultes, enfants</p>
+      <p>Soins dentaires, insectes, vertige, avion… La séance aide à regarder autrement ce qui déclenche la peur, pour retrouver de la liberté dans les situations du quotidien.</p>
+      <p class="orientation-actions"><a href="/contact?motif=phobies#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#peurs" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="estime" hidden>
+      <p class="surtitre">Prendre confiance</p>
+      <h4>Estime de soi</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>Se défaire des pensées limitantes nées de l&#39;enfance ou des relations. Par la suggestion, vous entrez dans un état réceptif, concentré sur ce que vous voulez accomplir, en restant conscient tout du long.</p>
+      <p class="orientation-actions"><a href="/contact?motif=estime#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#confiance" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="performances" hidden>
+      <p class="surtitre">Prendre confiance</p>
+      <h4>Performances</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>Préparer un examen, un concours, un entretien ou une prise de parole en public, ou améliorer ses performances sportives et professionnelles.</p>
+      <p class="orientation-actions"><a href="/contact?motif=performances#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#confiance" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="deuil" hidden>
+      <p class="surtitre">Traverser une épreuve</p>
+      <h4>Deuil et traumatismes</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>Un accompagnement en douceur pour s&#39;apaiser de la douleur et garder le positif. Le deuil d&#39;un travail ou d&#39;une relation est aussi concerné.</p>
+      <p class="orientation-actions"><a href="/contact?motif=deuil#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#epreuves" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="metaphore" hidden>
+      <p class="surtitre">Traverser une épreuve</p>
+      <h4>Vie antérieure, métaphore de vie</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>Une exploration de ce que l&#39;inconscient met en images : une métaphore qu&#39;il invente, ou une histoire transmise d&#39;une génération à l&#39;autre. Laëtitia ne tranche pas sur la réalité d&#39;une vie antérieure : elle part de ce que vous vivez.</p>
+      <p class="orientation-actions"><a href="/contact?motif=metaphore#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#epreuves" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="douleurs" hidden>
+      <p class="surtitre">Le corps et ses douleurs</p>
+      <h4>Douleurs chroniques, allergies, intolérances</h4>
+      <p class="orientation-pour">Pour adultes</p>
+      <p>Toujours après une consultation médicale et un diagnostic : un accompagnement pour mieux vivre avec des douleurs « mobiles » comme la fibromyalgie, des douleurs « fantômes » après une amputation, des tensions musculaires, des allergies ou des intolérances.</p>
+      <p class="orientation-note">L&#39;hypnose ne remplace pas un avis médical.</p>
+      <p class="orientation-actions"><a href="/contact?motif=douleurs#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#corps" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="accouchement" hidden>
+      <p class="surtitre">Naissance et enfance</p>
+      <h4>Préparation à l&#39;accouchement</h4>
+      <p class="orientation-pour">Pour grossesse et désir d&#39;enfant</p>
+      <p>La future mère apprend l&#39;auto-hypnose au cabinet, pour apprendre à gérer la douleur et aborder l&#39;accouchement plus sereinement. Idéalement, le suivi commence entre la 25e et la 28e semaine de grossesse.</p>
+      <p class="orientation-actions"><a href="/contact?motif=accouchement#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#naissance" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="fiv" hidden>
+      <p class="surtitre">Naissance et enfance</p>
+      <h4>FIV, PMA, stérilité, adoption</h4>
+      <p class="orientation-pour">Pour grossesse et désir d&#39;enfant</p>
+      <p>Aux côtés du suivi médical, un accompagnement pour libérer le corps et l&#39;esprit des obstacles, conscients ou inconscients, sur le chemin pour devenir mère.</p>
+      <p class="orientation-actions"><a href="/contact?motif=fiv#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#naissance" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article><article class="orientation-fiche" data-resultat="enfants" hidden>
+      <p class="surtitre">Naissance et enfance</p>
+      <h4>Les enfants, dès 3 ans</h4>
+      <p class="orientation-pour">Pour enfants</p>
+      <p>Peurs, phobies, harcèlement, traumatismes. Très réceptifs aux images et aux métaphores, les enfants peuvent trouver dans leur imaginaire de quoi retrouver du confort.</p>
+      <p class="orientation-note">Pour les enfants, une seule fiche réunit peurs, phobies, harcèlement et traumatismes.</p>
+      <p class="orientation-note">Séance enfant (moins de 18 ans) : 70 €.</p>
+      <p class="orientation-actions"><a href="/contact?motif=enfants#rendez-vous" class="bouton bouton--clair" data-libelle="Contact">Prendre rendez-vous pour ce thème</a><a href="/accompagnements#naissance" class="lien-fleche" data-libelle="Accompagnements">Voir la famille</a></p>
+    </article>
+  </div>
+</div>
     <ul class="familles-grille" data-anime="cascade">
-      <li class="famille" data-survol="incline" data-survol-force="4">
+      <li class="famille" data-famille-carte="habitudes" data-survol="incline" data-survol-force="4">
         <a class="famille-lien" href="/accompagnements#habitudes" data-libelle="Accompagnements">
           <figure class="media famille-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
@@ -143,7 +232,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <span class="famille-themes">Arrêter de fumer · Perdre du poids</span>
           </span>
         </a>
-      </li><li class="famille" data-survol="incline" data-survol-force="4">
+      </li><li class="famille" data-famille-carte="peurs" data-survol="incline" data-survol-force="4">
         <a class="famille-lien" href="/accompagnements#peurs" data-libelle="Accompagnements">
           <figure class="media famille-media" data-grok style="--cadrage:50% 55%;aspect-ratio:4 / 5">
   <picture>
@@ -156,7 +245,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <span class="famille-themes">Peurs et phobies</span>
           </span>
         </a>
-      </li><li class="famille" data-survol="incline" data-survol-force="4">
+      </li><li class="famille" data-famille-carte="confiance" data-survol="incline" data-survol-force="4">
         <a class="famille-lien" href="/accompagnements#confiance" data-libelle="Accompagnements">
           <figure class="media famille-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
@@ -169,7 +258,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <span class="famille-themes">Estime de soi · Performances</span>
           </span>
         </a>
-      </li><li class="famille" data-survol="incline" data-survol-force="4">
+      </li><li class="famille" data-famille-carte="epreuves" data-survol="incline" data-survol-force="4">
         <a class="famille-lien" href="/accompagnements#epreuves" data-libelle="Accompagnements">
           <figure class="media famille-media" data-grok style="--cadrage:50% 55%;aspect-ratio:4 / 5">
   <picture>
@@ -182,7 +271,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <span class="famille-themes">Deuil et traumatismes · Vie antérieure, métaphore de vie</span>
           </span>
         </a>
-      </li><li class="famille" data-survol="incline" data-survol-force="4">
+      </li><li class="famille" data-famille-carte="corps" data-survol="incline" data-survol-force="4">
         <a class="famille-lien" href="/accompagnements#corps" data-libelle="Accompagnements">
           <figure class="media famille-media" data-grok style="--cadrage:50% 55%;aspect-ratio:4 / 5">
   <picture>
@@ -195,7 +284,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <span class="famille-themes">Douleurs chroniques, allergies, intolérances</span>
           </span>
         </a>
-      </li><li class="famille" data-survol="incline" data-survol-force="4">
+      </li><li class="famille" data-famille-carte="naissance" data-survol="incline" data-survol-force="4">
         <a class="famille-lien" href="/accompagnements#naissance" data-libelle="Accompagnements">
           <figure class="media famille-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
@@ -243,7 +332,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="temps-texte">
       <header class="tete-section ">
   <p class="surtitre" data-anime>Le déroulé</p>
-  <h2 data-anime="lignes">Une séance en trois <em>temps</em></h2>
+  <h2 data-anime="lignes">Une séance en trois temps</h2>
 </header>
       <ol class="temps-liste" data-anime="cascade">
         <li class="temps-etape" data-etape="1"><span class="temps-num" aria-hidden="true">1</span><span><strong>Faire connaissance</strong>Vous échangez avec Laëtitia pour définir ensemble le but de la séance.</span></li><li class="temps-etape" data-etape="2"><span class="temps-num" aria-hidden="true">2</span><span><strong>S&#39;installer</strong>Vous vous installez confortablement, au calme.</span></li><li class="temps-etape" data-etape="3"><span class="temps-num" aria-hidden="true">3</span><span><strong>Se laisser guider</strong>La séance, personnalisée, est guidée par sa voix. Vous restez conscient du début à la fin.</span></li>
@@ -272,17 +361,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="tarifs section" id="tarifs">
-  <div class="conteneur">
+<section class="tarifs-bande section sombre" id="tarifs">
+  <div class="conteneur tarifs-bande-grille">
     <header class="tete-section ">
   <p class="surtitre" data-anime>Tarifs</p>
-  <h2 data-anime="lignes">Le prix d&#39;une <em>séance</em></h2>
+  <h2 data-anime="lignes">Le prix d&#39;une séance</h2>
 </header>
-    <div class="tarifs-grille" data-anime="cascade">
-      <div class="prix-carte"><p class="prix-nom">Séance adulte</p><p class="prix" data-prix><strong data-compteur="80">80</strong> €</p></div>
-      <div class="prix-carte"><p class="prix-nom">Séance enfant</p><p class="prix" data-prix><strong data-compteur="70">70</strong> €</p><p class="prix-note">moins de 18 ans, dès 3 ans</p></div>
-      <div class="prix-carte prix-carte--mutuelle"><p class="prix-nom">Remboursement</p><p>Selon votre contrat, votre complémentaire santé peut rembourser tout ou partie des séances. Le numéro d&#39;adhérente au SNH figure sur chaque facture.</p><p><a href="/la-seance#tarifs" class="lien-fleche" data-libelle="La séance">Tarifs et remboursement en détail</a></p></div>
-    </div>
+    <div class="bande-prix" data-anime="cascade">
+  <p class="bande-item"><span class="bande-nom">Séance adulte</span><strong class="bande-montant" data-prix><span data-compteur="80">80</span> €</strong></p>
+  <p class="bande-item"><span class="bande-nom">Séance enfant<small>dès 3 ans, moins de 18 ans</small></span><strong class="bande-montant" data-prix><span data-compteur="70">70</span> €</strong></p>
+  <div class="bande-mutuelle"><p>Remboursement possible par votre complémentaire santé, selon votre contrat. Le numéro d&#39;adhérente au SNH figure sur chaque facture.</p><p><a href="/la-seance#tarifs" class="lien-fleche" data-libelle="La séance">Tarifs et remboursement en détail</a></p></div>
+</div>
   </div>
 </section>
 <section class="cabinets section" id="cabinets">
@@ -290,7 +379,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <header class="tete-section ">
   <p class="surtitre" data-anime>Où consulter</p>
-  <h2 data-anime="lignes">Deux cabinets dans le <em>Haut-Doubs</em></h2>
+  <h2 data-anime="lignes">Deux cabinets dans le Haut-Doubs</h2>
   <p class="tete-texte" data-anime>Deux adresses, un même secrétariat : les rendez-vous se prennent au téléphone, pour l&#39;un ou l&#39;autre cabinet.</p>
 </header>
       <div class="cabinets-cartes" data-anime="cascade"><article class="cabinet" id="cabinet-morteau">
@@ -326,7 +415,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur faq-grille">
     <header class="tete-section ">
   <p class="surtitre" data-anime>Questions</p>
-  <h2 data-anime="lignes">Vous vous <em>demandez</em></h2>
+  <h2 data-anime="lignes">Vous vous demandez</h2>
 </header>
     <div class="faq-liste" data-anime="cascade">
       <details class="faq-item"><summary><span>Les séances sont-elles remboursées ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Cela dépend de votre complémentaire santé. Les séances d&#39;arrêt du tabac sont souvent prises en charge, comme les substituts nicotiniques ; les autres relèvent en général du forfait « médecines douces ». Le numéro d&#39;adhérente au SNH figure sur la facture : demandez à votre mutuelle ce qu&#39;elle rembourse.</p></details><details class="faq-item"><summary><span>Comment se sent-on sous hypnose ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>C&#39;est un état de conscience modifié, et naturel : il ressemble à la rêverie d&#39;un long trajet sur l&#39;autoroute, ou au sursaut que l&#39;on peut avoir en s&#39;endormant.</p></details><details class="faq-item"><summary><span>Me ferez-vous faire quelque chose que je refuserais ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Non. L&#39;hypnose thérapeutique n&#39;a rien à voir avec l&#39;hypnose de spectacle : l&#39;inconscient garde ses sécurités. Laëtitia vous accompagne vers votre objectif, dans un cadre bienveillant et non directif.</p></details><details class="faq-item"><summary><span>Peut-on rester « bloqué » sous hypnose ?</span><span class="faq-signe" aria-hidden="true"></span></summary><p>Non. L&#39;état hypnotique est un état naturel, proche du début du sommeil, sain et reposant : on en sort à la fin de la séance.</p></details>

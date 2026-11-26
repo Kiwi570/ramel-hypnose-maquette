@@ -77,6 +77,12 @@ export default (c) => {
               <label class="fpe__puce"><input type="radio" name="pour" value="adulte" required>${c.t('contact.formulaire.adulte')} · ${c.t('contact.formulaire.adulteNote')}</label>
               <label class="fpe__puce"><input type="radio" name="pour" value="enfant" required>${c.t('contact.formulaire.enfant')} · ${c.t('contact.formulaire.enfantNote')}</label>
             </div>
+            <p class="fpe__sous">${c.t('contact.formulaire.creneau')}</p>
+            <div class="fpe__groupe fpe__puces" data-libelle="${c.s('contact.formulaire.creneau')}">
+              <label class="fpe__puce"><input type="radio" name="creneau" value="matin">${c.t('contact.formulaire.matin')}</label>
+              <label class="fpe__puce"><input type="radio" name="creneau" value="apres-midi">${c.t('contact.formulaire.apresMidi')}</label>
+              <label class="fpe__puce"><input type="radio" name="creneau" value="indifferent">${c.t('contact.formulaire.indiffCreneau')}</label>
+            </div>
           </fieldset>
           <fieldset class="fpe__etape" data-etape="${c.s('contact.formulaire.e3')}">
             <legend class="fpe__legende"><span class="fpe__titre" tabindex="-1">${c.t('contact.formulaire.q3')}</span></legend>

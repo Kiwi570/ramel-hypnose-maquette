@@ -25,7 +25,13 @@
     "itineraire": "Itinéraire",
     "nouvelOnglet": "(nouvel onglet)",
     "rendezVousPour": "Rendez-vous pour ce thème",
-    "decouvrir": "Voir le détail"
+    "decouvrir": "Voir le détail",
+    "prix": {
+      "adulte": "Séance adulte",
+      "enfant": "Séance enfant",
+      "enfantNote": "dès 3 ans, moins de 18 ans",
+      "mutuelle": "Remboursement possible par votre complémentaire santé, selon votre contrat. Le numéro d'adhérente au SNH figure sur chaque facture."
+    }
   },
   "pages": {
     "accueil": {
@@ -81,7 +87,8 @@
       "action": "Appeler le 06 70 02 11 36",
       "action2": "Prendre rendez-vous",
       "info": "Séance adulte 80 € · enfant 70 €",
-      "alt": "Pâturages et forêts de sapins dans la brume d'un matin d'automne"
+      "alt": "Pâturages et forêts de sapins dans la brume d'un matin d'automne",
+      "court": "Avec Laëtitia Ramel, pour les adultes et les enfants dès 3 ans."
     },
     "familles": {
       "surtitre": "Accompagnements",
@@ -152,6 +159,17 @@
       "titreMot": "rendez-vous",
       "texte": "Le secrétariat répond pour les deux cabinets. Vous pouvez aussi écrire, ou laisser une demande en ligne.",
       "demande": "Faire une demande"
+    },
+    "orientation": {
+      "titre": "Trouver mon accompagnement",
+      "pour": "C'est…",
+      "quoi": "Ce qui vous amène",
+      "vide": "Choisissez ce qui vous amène : la fiche s'affiche ici, avec un rendez-vous déjà préparé.",
+      "enfantNote": "Pour les enfants, une seule fiche réunit peurs, phobies, harcèlement et traumatismes.",
+      "rdv": "Prendre rendez-vous pour ce thème",
+      "fiche": "Voir la famille",
+      "pourQui": "Pour",
+      "region": "Résultat de la recherche d'accompagnement"
     }
   },
   "accompagnements": {
@@ -224,7 +242,12 @@
       "i3": "On peut rester bloqué.",
       "r3": "Non : c'est un état naturel, proche du début du sommeil, dont on sort à la fin de la séance.",
       "i4": "C'est comme à la télévision.",
-      "r4": "L'hypnose thérapeutique est douce et non directive : rien à voir avec l'hypnose de spectacle."
+      "r4": "L'hypnose thérapeutique est douce et non directive : rien à voir avec l'hypnose de spectacle.",
+      "jeu": "Vrai ou faux ? Répondez, puis lisez la réponse.",
+      "vrai": "Vrai",
+      "faux": "Faux",
+      "bien": "Bien vu : c'est faux.",
+      "non": "Eh non : c'est une idée reçue."
     },
     "tarifs": {
       "surtitre": "Tarifs et remboursement",
@@ -354,7 +377,11 @@
       "envoyer": "Envoyer la demande",
       "merci": "Demande prête",
       "fin": "Ceci est une démonstration : rien n'a été envoyé. Sur le vrai site, le secrétariat vous rappellera.",
-      "recommencer": "Nouvelle demande"
+      "recommencer": "Nouvelle demande",
+      "creneau": "Plutôt (selon les disponibilités du cabinet)",
+      "matin": "Le matin",
+      "apresMidi": "L'après-midi",
+      "indiffCreneau": "Peu importe"
     }
   },
   "introuvable": {

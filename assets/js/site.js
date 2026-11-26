@@ -2,8 +2,8 @@
    le menu, les mesures et la bibliothèque d'effets (lignes, cascade, rideau, parallaxe, zoom, trace, plein écran,
    compteurs, magnétique, incline). Effets du plan, marqués data-effet :
    paupieres (intro), brume, trois-temps, carte-cabinets, souffle, deroule, parcours, rature, amande, cout-tabac. */
-import { demarrer, boucle, centreOuverture, poserAmande, quand } from './socle/index.js?v=1';
-import { init as initFormulaire } from './fpe.js?v=1';
+import { demarrer, boucle, centreOuverture, poserAmande, quand, aller } from './socle/index.js?v=2';
+import { init as initFormulaire } from './fpe.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -192,6 +192,25 @@ function ratures() {
   });
 }
 
+/* ---------- Vrai ou faux ? Le visiteur répond d'un toucher ; la rature et la réponse sont là de toute façon ---------- */
+function vraiFaux() {
+  $$('[data-vf]').forEach((ligne) => {
+    const boutons = $$('[data-vf-choix]', ligne);
+    const retour = ligne.querySelector('.vf-retour');
+    const rature = ligne.querySelector('.rature-clic');
+    boutons.forEach((b) => b.addEventListener('click', () => {
+      boutons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const bien = b.dataset.vfChoix === 'faux';
+      retour.textContent = bien ? retour.dataset.bien : retour.dataset.non;
+      ligne.classList.toggle('vf-bien', bien);
+      ligne.classList.toggle('vf-non', !bien);
+      /* Une seconde rature, propre au clic : celle du défilement et son déclencheur restent en place. */
+      if (!ligne.dataset.vfFait) { ligne.dataset.vfFait = '1'; gsap.fromTo(rature, { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: 'power2.inOut' }); }
+      gsap.fromTo(retour, { y: 6, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 });
+    }));
+  });
+}
+
 /* ---------- Amande du portrait : elle monte doucement au défilement ---------- */
 function amande() {
   const a = $('[data-effet="amande"]');
@@ -218,7 +237,7 @@ function coutTabac() {
     gsap.to(barre, { scaleX: Math.max(0.03, ratio()), duration: 0.35, ease: 'power2.out', overwrite: true });
   };
   entree.addEventListener('input', maj);
-  gsap.fromTo(barre, { scaleX: 0.03 }, { scaleX: () => Math.max(0.03, ratio()), duration: 1.2, ease: 'power2.out', scrollTrigger: { trigger: outil, start: 'top 80%', once: true } });
+  gsap.fromTo(barre, { scaleX: 0.03 }, { scaleX: () => Math.max(0.03, ratio()), duration: 1.2, ease: 'power2.out', scrollTrigger: { trigger: outil.parentElement, start: 'top 70%', once: true } });
 }
 
 /* ---------- Filtres des accompagnements (gardés dans l'adresse : ?famille=peurs) ---------- */
@@ -256,6 +275,43 @@ function filtres() {
   if (initial && boutons.some((b) => b.dataset.filtre === initial)) appliquer(initial, false);
 }
 
+/* ---------- Trouver mon accompagnement : profil, puis motif ; la fiche s'affiche et la famille est signalée dans la grille ---------- */
+function orientation() {
+  const zone = $('[data-orientation]');
+  if (!zone) return;
+  const profils = $$('[data-profil]', zone);
+  const choix = $$('[data-theme]', zone);
+  const fiches = $$('[data-resultat]', zone);
+  const quoi = zone.querySelector('[data-quoi]');
+  const cartes = $$('[data-famille-carte]');
+  const montrer = (id) => {
+    const cible = fiches.find((f) => f.dataset.resultat === id) || fiches.find((f) => f.dataset.resultat === 'vide');
+    fiches.forEach((f) => { f.hidden = f !== cible; });
+    gsap.fromTo(cible, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out', overwrite: true });
+    const famille = cible.querySelector('.orientation-actions a[href*="accompagnements"]');
+    const fid = famille ? new URL(famille.href).hash.slice(1) : '';
+    cartes.forEach((k) => k.classList.toggle('choisie', k.dataset.familleCarte === fid));
+    /* Sur une colonne (téléphone, tablette), la fiche est sous les pastilles : on la ramène à l'écran. */
+    if (id !== 'vide' && window.matchMedia('(max-width: 860px)').matches) {
+      requestAnimationFrame(() => {
+        const r = cible.getBoundingClientRect();
+        if (r.top > window.innerHeight * 0.55 || r.top < 0) aller(cible.parentElement);
+      });
+    }
+  };
+  profils.forEach((b) => b.addEventListener('click', () => {
+    profils.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    choix.forEach((x) => { x.hidden = x.dataset.pourProfil !== b.dataset.profil; x.setAttribute('aria-pressed', 'false'); });
+    const direct = b.dataset.direct;
+    quoi.hidden = !!direct;
+    montrer(direct || 'vide');
+  }));
+  choix.forEach((b) => b.addEventListener('click', () => {
+    choix.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    montrer(b.dataset.theme);
+  }));
+}
+
 /* ---------- Demande de rendez-vous : module de la bibliothèque, motif prérempli par l'adresse (?motif=tabac) ---------- */
 function formulaire() {
   const root = $('.fpe');
@@ -282,6 +338,8 @@ demarrer({
     amande();
     coutTabac();
     filtres();
+    orientation();
+    vraiFaux();
     formulaire();
   },
   jouer,

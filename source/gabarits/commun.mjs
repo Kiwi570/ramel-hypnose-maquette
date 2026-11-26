@@ -61,13 +61,14 @@ function entete(c) {
   return html`<header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="${c.url('accueil')}" aria-label="${c.s('commun.logo')}" data-libelle="${c.libelle('accueil')}"${c.page.cle === 'accueil' ? brut(' aria-current="page"') : ''}>
-      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom"><span>${c.site.nom}</span><small>${c.site.sousTitre}</small></span>
+      <svg class="oeil" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path class="oeil-contour" d="M3 20 C 11 9, 29 9, 37 20 C 29 31, 11 31, 3 20 Z"/><g class="oeil-iris"><circle cx="20" cy="20" r="6.2"/><circle class="oeil-reflet" cx="22.2" cy="17.8" r="1.7"/></g></svg><span class="entete-nom"><span>${c.site.nom}</span><small>${c.site.sousTitre}</small></span>
     </a>
     <nav data-nav aria-label="${c.s('commun.navigation')}">
       <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
+      <a class="entete-tel" href="tel:${c.site.contact.telephoneLien}"><span class="visuellement-cache">${c.t('commun.appeler')} </span>${c.site.contact.telephone}</a>
       ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>

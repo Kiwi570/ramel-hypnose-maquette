@@ -1,6 +1,6 @@
 /* La séance : ouverture scindée (image à gauche), déroulé en trois temps, idées reçues raturées, tarifs, appel. */
 import { html } from '../../outils/gabarit.mjs';
-import { titre, appel } from '../gabarits/composants.mjs';
+import { titre, appel, bandePrix } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'la-seance', fichier: 'la-seance', imagePartage: 'grok/seance-ouverture-1280.webp', apercus: [['.scindee-media', 'grok/seance-ouverture']] };
 
@@ -41,11 +41,19 @@ export default (c) => html`
 
 <section class="idees section" id="idees-recues">
   <div class="conteneur">
-    ${titre(c, 'seance.idees')}
+    ${titre(c, 'seance.idees', { accent: true })}
+    <p class="idees-jeu" data-anime>${c.t('seance.idees.jeu')}</p>
     <ul class="idees-liste">
-      ${[1, 2, 3, 4].map((i) => html`<li class="idee" data-anime>
-        <p class="idee-recue"><span class="idee-texte">${c.t(`seance.idees.i${i}`)}</span><span class="rature" aria-hidden="true" data-effet="rature"></span></p>
-        <p class="idee-reponse">${c.t(`seance.idees.r${i}`)}</p>
+      ${[1, 2, 3, 4].map((i) => html`<li class="idee" data-vf>
+        <div class="idee-gauche">
+          <p class="idee-recue"><span class="idee-texte">${c.t(`seance.idees.i${i}`)}</span><span class="rature" aria-hidden="true" data-effet="rature"></span><span class="rature rature-clic" aria-hidden="true"></span></p>
+          <div class="vf" role="group" aria-label="${c.s('seance.idees.jeu')}">
+            <button type="button" class="vf-bouton" data-vf-choix="vrai" aria-pressed="false">${c.t('seance.idees.vrai')}</button>
+            <button type="button" class="vf-bouton" data-vf-choix="faux" aria-pressed="false">${c.t('seance.idees.faux')}</button>
+            <span class="vf-retour" aria-live="polite" data-bien="${c.s('seance.idees.bien')}" data-non="${c.s('seance.idees.non')}"></span>
+          </div>
+        </div>
+        <p class="idee-reponse" data-anime>${c.t(`seance.idees.r${i}`)}</p>
       </li>`)}
     </ul>
   </div>
@@ -54,10 +62,7 @@ export default (c) => html`
 <section class="tarifs-detail section" id="tarifs">
   <div class="conteneur">
     ${titre(c, 'seance.tarifs')}
-    <div class="tarifs-grille" data-anime="cascade">
-      <div class="prix-carte"><p class="prix-nom">${c.t('seance.tarifs.adulte')}</p><p class="prix" data-prix><strong data-compteur="80">80</strong> €</p></div>
-      <div class="prix-carte"><p class="prix-nom">${c.t('seance.tarifs.enfant')}</p><p class="prix" data-prix><strong data-compteur="70">70</strong> €</p><p class="prix-note">${c.t('seance.tarifs.enfantNote')}</p></div>
-    </div>
+    <div class="bande-boite sombre">${bandePrix(c, { lien: false, mutuelle: false })}</div>
     <div class="mutuelle-grille" data-anime="cascade">
       ${[1, 2].map((i) => html`<div class="mutuelle"><h3>${c.t(`seance.tarifs.m${i}t`)}</h3><p>${c.t(`seance.tarifs.m${i}`)}</p></div>`)}
       <div class="mutuelle mutuelle-snh">${c.media({ nom: 'logo-snh', alt: c.s('seance.tarifs.snhAlt'), classe: 'snh-logo', sizes: '64px' })}<h3>${c.t('seance.tarifs.m3t')}</h3><p>${c.t('seance.tarifs.m3')}</p></div>
